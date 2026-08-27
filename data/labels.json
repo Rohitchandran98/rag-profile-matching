@@ -1,0 +1,288 @@
+{
+  "resumes": {
+    "aarav_sharma.pdf": {
+      "name": "Aarav Sharma",
+      "role": "ml_engineer",
+      "years": 8,
+      "education": "masters"
+    },
+    "priya_rao.docx": {
+      "name": "Priya Rao",
+      "role": "ml_engineer",
+      "years": 6,
+      "education": "phd"
+    },
+    "rohan_krishnan.txt": {
+      "name": "Rohan Krishnan",
+      "role": "ml_engineer",
+      "years": 3,
+      "education": "bachelors"
+    },
+    "meera_novak.pdf": {
+      "name": "Meera Novak",
+      "role": "ml_engineer",
+      "years": 11,
+      "education": "masters"
+    },
+    "kabir_tanaka.docx": {
+      "name": "Kabir Tanaka",
+      "role": "ml_engineer",
+      "years": 2,
+      "education": "masters"
+    },
+    "ananya_mehta.txt": {
+      "name": "Ananya Mehta",
+      "role": "data_scientist",
+      "years": 7,
+      "education": "phd"
+    },
+    "vikram_verma.pdf": {
+      "name": "Vikram Verma",
+      "role": "data_scientist",
+      "years": 4,
+      "education": "masters"
+    },
+    "sneha_singh.docx": {
+      "name": "Sneha Singh",
+      "role": "data_scientist",
+      "years": 9,
+      "education": "masters"
+    },
+    "arjun_alvarez.txt": {
+      "name": "Arjun Alvarez",
+      "role": "data_scientist",
+      "years": 2,
+      "education": "bachelors"
+    },
+    "divya_farouk.pdf": {
+      "name": "Divya Farouk",
+      "role": "backend_java",
+      "years": 9,
+      "education": "bachelors"
+    },
+    "nikhil_nair.docx": {
+      "name": "Nikhil Nair",
+      "role": "backend_java",
+      "years": 5,
+      "education": "bachelors"
+    },
+    "ishita_gupta.txt": {
+      "name": "Ishita Gupta",
+      "role": "backend_java",
+      "years": 12,
+      "education": "masters"
+    },
+    "karthik_kulkarni.pdf": {
+      "name": "Karthik Kulkarni",
+      "role": "backend_java",
+      "years": 3,
+      "education": "bachelors"
+    },
+    "tanvi_fischer.docx": {
+      "name": "Tanvi Fischer",
+      "role": "backend_python",
+      "years": 7,
+      "education": "bachelors"
+    },
+    "siddharth_lin.txt": {
+      "name": "Siddharth Lin",
+      "role": "backend_python",
+      "years": 4,
+      "education": "masters"
+    },
+    "neha_bose.pdf": {
+      "name": "Neha Bose",
+      "role": "backend_python",
+      "years": 10,
+      "education": "bachelors"
+    },
+    "rahul_desai.docx": {
+      "name": "Rahul Desai",
+      "role": "backend_python",
+      "years": 2,
+      "education": "bachelors"
+    },
+    "aditi_okafor.txt": {
+      "name": "Aditi Okafor",
+      "role": "frontend",
+      "years": 6,
+      "education": "bachelors"
+    },
+    "manish_okonkwo.pdf": {
+      "name": "Manish Okonkwo",
+      "role": "frontend",
+      "years": 3,
+      "education": "bachelors"
+    },
+    "pooja_iyer.docx": {
+      "name": "Pooja Iyer",
+      "role": "frontend",
+      "years": 9,
+      "education": "masters"
+    },
+    "daniel_chatterjee.txt": {
+      "name": "Daniel Chatterjee",
+      "role": "frontend",
+      "years": 4,
+      "education": "bachelors"
+    },
+    "laura_bhat.pdf": {
+      "name": "Laura Bhat",
+      "role": "data_engineer",
+      "years": 8,
+      "education": "masters"
+    },
+    "chen_wei.docx": {
+      "name": "Chen Wei",
+      "role": "data_engineer",
+      "years": 5,
+      "education": "bachelors"
+    },
+    "miguel_petrova.txt": {
+      "name": "Miguel Petrova",
+      "role": "data_engineer",
+      "years": 3,
+      "education": "bachelors"
+    },
+    "fatima_reddy.pdf": {
+      "name": "Fatima Reddy",
+      "role": "devops",
+      "years": 10,
+      "education": "bachelors"
+    },
+    "jonas_joshi.docx": {
+      "name": "Jonas Joshi",
+      "role": "devops",
+      "years": 6,
+      "education": "bachelors"
+    },
+    "aisha_pillai.txt": {
+      "name": "Aisha Pillai",
+      "role": "devops",
+      "years": 4,
+      "education": "masters"
+    },
+    "marcus_haddad.pdf": {
+      "name": "Marcus Haddad",
+      "role": "mobile",
+      "years": 7,
+      "education": "bachelors"
+    },
+    "yuki_adeyemi.docx": {
+      "name": "Yuki Adeyemi",
+      "role": "mobile",
+      "years": 4,
+      "education": "bachelors"
+    },
+    "elena_kapoor.txt": {
+      "name": "Elena Kapoor",
+      "role": "qa",
+      "years": 8,
+      "education": "bachelors"
+    },
+    "omar_menon.pdf": {
+      "name": "Omar Menon",
+      "role": "qa",
+      "years": 3,
+      "education": "bachelors"
+    },
+    "grace_shah.docx": {
+      "name": "Grace Shah",
+      "role": "product",
+      "years": 9,
+      "education": "masters"
+    },
+    "ravi_bello.txt": {
+      "name": "Ravi Bello",
+      "role": "product",
+      "years": 5,
+      "education": "bachelors"
+    }
+  },
+  "jobs": {
+    "jd_ml_platform": {
+      "title": "Senior Machine Learning Engineer",
+      "relevant_roles": [
+        "ml_engineer",
+        "data_scientist"
+      ],
+      "relevant_resumes": [
+        "aarav_sharma.pdf",
+        "ananya_mehta.txt",
+        "arjun_alvarez.txt",
+        "kabir_tanaka.docx",
+        "meera_novak.pdf",
+        "priya_rao.docx",
+        "rohan_krishnan.txt",
+        "sneha_singh.docx",
+        "vikram_verma.pdf"
+      ]
+    },
+    "jd_backend_payments": {
+      "title": "Backend Engineer, Payments Platform",
+      "relevant_roles": [
+        "backend_java",
+        "backend_python"
+      ],
+      "relevant_resumes": [
+        "divya_farouk.pdf",
+        "ishita_gupta.txt",
+        "karthik_kulkarni.pdf",
+        "neha_bose.pdf",
+        "nikhil_nair.docx",
+        "rahul_desai.docx",
+        "siddharth_lin.txt",
+        "tanvi_fischer.docx"
+      ]
+    },
+    "jd_frontend_growth": {
+      "title": "Senior Frontend Engineer, Growth",
+      "relevant_roles": [
+        "frontend"
+      ],
+      "relevant_resumes": [
+        "aditi_okafor.txt",
+        "daniel_chatterjee.txt",
+        "manish_okonkwo.pdf",
+        "pooja_iyer.docx"
+      ]
+    },
+    "jd_data_platform": {
+      "title": "Senior Data Engineer",
+      "relevant_roles": [
+        "data_engineer",
+        "backend_python"
+      ],
+      "relevant_resumes": [
+        "chen_wei.docx",
+        "laura_bhat.pdf",
+        "miguel_petrova.txt",
+        "neha_bose.pdf",
+        "rahul_desai.docx",
+        "siddharth_lin.txt",
+        "tanvi_fischer.docx"
+      ]
+    },
+    "jd_sre_platform": {
+      "title": "Site Reliability Engineer",
+      "relevant_roles": [
+        "devops"
+      ],
+      "relevant_resumes": [
+        "aisha_pillai.txt",
+        "fatima_reddy.pdf",
+        "jonas_joshi.docx"
+      ]
+    },
+    "jd_mobile_android": {
+      "title": "Senior Android Engineer",
+      "relevant_roles": [
+        "mobile"
+      ],
+      "relevant_resumes": [
+        "marcus_haddad.pdf",
+        "yuki_adeyemi.docx"
+      ]
+    }
+  }
+}

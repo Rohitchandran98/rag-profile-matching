@@ -1,0 +1,27 @@
+Ravi Bello
+Product Manager | Gurugram, India | ravi.bello@example.com | +91 9592697970
+linkedin.com/in/ravi-bello
+
+SUMMARY
+Product Manager with 5 years shipping fintech and marketplace products. Works close to engineering and writes the metrics before the spec.
+
+SKILLS
+Product Strategy, Roadmapping, SQL, Stakeholder Management, A/B Testing, Analytics, Amplitude, Go To Market, Pricing, Figma
+
+EXPERIENCE
+Product Manager, Sunbird Telecom | Jun 2024 - Present
+- Grew activation by 18% by reordering the onboarding flow after 9 user interviews
+- Owned the payments roadmap for a 5M user product across 14 squads
+- Wrote the specs and metrics for the partner API that now carries 12% of volume
+
+Senior Product Manager, Zeta Payments | Mar 2021 - Apr 2024
+- Ran the pricing rework that moved gross margin up 4 points
+- Wrote the specs and metrics for the partner API that now carries 40% of volume
+- Grew activation by 22% by reordering the onboarding flow after 4 user interviews
+
+PROJECTS
+- Zero to one launch of a lending product with an embedded underwriting partner
+- Merchant self serve dashboard that removed 1.2M support tickets a month
+
+EDUCATION
+B.Sc in Mathematics and Computing, VIT Vellore, 2020

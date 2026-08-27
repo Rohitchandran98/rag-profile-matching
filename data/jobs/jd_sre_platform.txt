@@ -1,0 +1,22 @@
+Site Reliability Engineer
+Nimbus Grid | Gurugram, India
+
+Our platform team gives product engineers a paved road to production. You will help build
+and run it.
+
+What you will do
+- Operate multi region Kubernetes clusters and the GitOps delivery around them
+- Write Terraform modules that teams can use without asking us questions
+- Own SLOs, alerting and the incident process
+- Push cloud spend down without making anything slower
+
+Must have
+- 4+ years in SRE, DevOps or platform engineering
+- Strong Kubernetes and Terraform experience on AWS
+- CI/CD pipeline ownership, for example GitHub Actions, Jenkins or ArgoCD
+- Scripting in Python or Bash
+
+Nice to have
+- Prometheus and Grafana at scale
+- Service mesh experience with Istio or Linkerd
+- Cost optimisation work with spot capacity

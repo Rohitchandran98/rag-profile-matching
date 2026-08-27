@@ -1,0 +1,22 @@
+Senior Android Engineer
+Trailhead Mobility | Bengaluru, India
+
+Our Android app is how riders and drivers actually use the product. It has to be fast on
+cheap phones and flaky networks.
+
+What you will do
+- Build features in Kotlin and Jetpack Compose
+- Drive down cold start time, crash rate and app size
+- Own the release train, staged rollouts and regression suites
+- Work with the backend team on API design for low bandwidth conditions
+
+Must have
+- 4+ years of native Android development with Kotlin
+- Jetpack Compose in production
+- Strong grasp of Android lifecycle, memory and performance profiling
+- REST API integration and offline first patterns
+
+Nice to have
+- Kotlin Multiplatform
+- Firebase, Room, Coroutines
+- iOS or Flutter exposure

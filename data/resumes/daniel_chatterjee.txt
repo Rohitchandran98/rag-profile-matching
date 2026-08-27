@@ -1,0 +1,30 @@
+Daniel Chatterjee
+Frontend Engineer | Chennai, India | daniel.chatterjee@example.com | +91 9292540196
+linkedin.com/in/daniel-chatterjee
+
+SUMMARY
+Frontend Engineer with 4 years shipping user facing web products. Cares about performance budgets and accessibility as much as pixel accuracy.
+
+SKILLS
+JavaScript, TypeScript, React, CSS, HTML, Redux, Next.js, Accessibility, Storybook
+
+EXPERIENCE
+Frontend Engineer, Orbital Media | Jun 2024 - Present
+- Took the booking funnel to WCAG 2.1 AA and wired axe checks into CI
+- Cut the main bundle by 31% with route level code splitting and dependency pruning
+- Set up the design system in Storybook, now used by 9 product teams
+
+Frontend Engineer, Cygnus Retail | Jun 2022 - Feb 2024
+- Set up the design system in Storybook, now used by 4 product teams
+- Cut the main bundle by 18% with route level code splitting and dependency pruning
+- Rebuilt the checkout flow in Next.js, moving Largest Contentful Paint from 2.4s to 1.2s
+
+PROJECTS
+- Realtime dashboard rendering 45k points per second on canvas without dropping frames
+- Micro frontend shell using module federation for three independently deployed teams
+
+EDUCATION
+B.Tech in Computer Science, Manipal Institute of Technology, 2022
+
+CERTIFICATIONS
+- Databricks Certified Data Engineer Associate

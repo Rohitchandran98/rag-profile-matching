@@ -1,0 +1,28 @@
+Aisha Pillai
+DevOps Engineer | Gurugram, India | aisha.pillai@example.com | +91 9718699021
+linkedin.com/in/aisha-pillai
+
+SUMMARY
+DevOps Engineer with 4 years running production infrastructure. Prefers boring, reproducible platforms that product teams can self serve.
+
+SKILLS
+Kubernetes, Terraform, AWS, Docker, CI/CD, Linux, Istio, ArgoCD, GitHub Actions
+
+EXPERIENCE
+DevOps Engineer, Trailhead Mobility | Aug 2024 - Present
+- Reduced mean time to recovery from 2 hours to 90 minutes with runbooks and better alerts
+- Cut the cloud bill by 40% using spot node pools and right sized resource requests
+- Wrote the Terraform modules every product team now uses to stand up an environment
+
+Site Reliability Engineer, Sunbird Telecom | Mar 2022 - Nov 2024
+- Cut the cloud bill by 18% using spot node pools and right sized resource requests
+- Wrote the Terraform modules every product team now uses to stand up an environment
+- Brought deploy frequency from weekly to 3 times a day with trunk based CI
+
+PROJECTS
+- Blue green deploy controller for stateful services with automated rollback on SLO burn
+- Central observability stack with Prometheus, Loki and 1.2M recording rules
+
+EDUCATION
+M.Tech in Computer Science, Delhi Technological University, 2021
+B.E. in Information Technology, IIT Kanpur, 2019

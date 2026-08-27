@@ -1,0 +1,21 @@
+Senior Frontend Engineer, Growth
+Orbital Media | Remote (India or EU)
+
+We want someone to own the acquisition and onboarding surfaces of our web product.
+Performance and accessibility are requirements here, not polish.
+
+What you will do
+- Build and maintain conversion critical flows in React and Next.js
+- Hold a performance budget and defend it in code review
+- Extend our design system and its Storybook documentation
+- Write Cypress and Jest coverage for the journeys that pay the bills
+
+Must have
+- 5+ years of frontend engineering with JavaScript and TypeScript
+- Deep React experience including state management patterns
+- Demonstrated work on web performance, Core Web Vitals or bundle size
+- Familiarity with accessibility standards such as WCAG 2.1
+
+Nice to have
+- GraphQL, Tailwind CSS, micro frontends
+- Running A/B tests on the frontend

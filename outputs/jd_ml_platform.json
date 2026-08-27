@@ -1,0 +1,994 @@
+{
+  "job_description": "Senior Machine Learning Engineer\nZeta Payments | Bengaluru, India (hybrid)\n\nAbout the role\nWe are building the risk and personalisation models that sit in the transaction path for\nmillions of payments a day. You will own models end to end, which here means the feature\npipeline, the training job, the serving path and the monitoring that wakes you up.\n\nWhat you will do\n- Design and ship production models for fraud scoring and merchant recommendations\n- Build reliable feature pipelines and keep offline and online features in parity\n- Take models to production yourself using Docker and our Kubernetes based serving stack\n- Set up drift and performance monitoring, and act on what it tells you\n\nMust have\n- 5+ years of Python in production, not just notebooks\n- Strong machine learning fundamentals with PyTorch or TensorFlow\n- Experience with SQL and large scale data processing such as Spark\n- Comfort with MLOps tooling, for example MLflow, Airflow or an equivalent\n\nNice to have\n- Recommendation or ranking systems\n- AWS SageMaker, Ray, or low latency model serving\n- A masters or PhD in a quantitative field",
+  "job_title": "Senior Machine Learning Engineer",
+  "retrieval": {
+    "mode": "hybrid",
+    "top_k": 10,
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "critical_skills": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "PyTorch",
+      "TensorFlow",
+      "MLflow",
+      "MLOps",
+      "Spark",
+      "Airflow"
+    ],
+    "min_years": 5,
+    "candidates_considered": 33,
+    "candidates_filtered_out": 13,
+    "latency_ms": 191.1
+  },
+  "top_matches": [
+    {
+      "candidate_name": "Aarav Sharma",
+      "resume_path": "data/resumes/aarav_sharma.pdf",
+      "match_score": 96.8,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "Machine Learning",
+        "PyTorch",
+        "TensorFlow",
+        "MLflow",
+        "MLOps",
+        "Spark",
+        "Airflow"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Senior ML Engineer, Cygnus Retail | Aug 2023 - Present\n- Cut model training time from 4 hours to under 35 minutes by moving the feature pipeline to Spark\n- Reduced inference p99 latency from 600ms to 90ms with ONNX quantisation\n- Built an offline to online feature parity check that caught 6 silent training serving skews in one quarter\nMachine Learning Engineer, Zeta Payments | Jan 2021 - Jul 2023\n- Reduced inference p99 latency from 200ms to 35ms with ONNX quantisation\n- Built an offline to online feature parity check that caught 3 silent training serving skews in one quarter\n- Set up drift monitoring with population stability index alerts routed to PagerDuty",
+        "[SKILLS] Python, PyTorch, scikit-learn, Machine Learning, MLflow, SQL, Airflow, Feature Store, Spark,\nTensorFlow",
+        "[EXPERIENCE] - Set up drift monitoring with population stability index alerts routed to PagerDuty\nMachine Learning Engineer, Nimbus Grid | Mar 2018 - Nov 2021\n- Reduced inference p99 latency from 400ms to 35ms with ONNX quantisation\n- Owned the churn propensity model that scores 5M customers nightly, lifting campaign conversion by\n22%\n- Cut model training time from 4 hours to under 45 minutes by moving the feature pipeline to Spark"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 9 of 9 critical skills (Python, SQL, Machine Learning, PyTorch, TensorFlow). 8 years of experience against the 5+ asked for. Masters level education. Semantic fit 0.94, keyword fit 1.00.",
+      "missing_skills": [],
+      "years_experience": 8.0,
+      "education_level": "masters",
+      "current_title": "Senior ML Engineer",
+      "score_components": {
+        "semantic": 0.941,
+        "keyword": 1.0,
+        "skill_coverage": 1.0,
+        "experience_fit": 0.94
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.792
+        },
+        {
+          "section": "skills",
+          "cosine": 0.776
+        },
+        {
+          "section": "experience",
+          "cosine": 0.686
+        },
+        {
+          "section": "summary",
+          "cosine": 0.764
+        }
+      ],
+      "_resume_id": "aarav_sharma.pdf"
+    },
+    {
+      "candidate_name": "Priya Rao",
+      "resume_path": "data/resumes/priya_rao.docx",
+      "match_score": 88.1,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "Machine Learning",
+        "PyTorch",
+        "MLflow",
+        "MLOps",
+        "Spark",
+        "Airflow"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Senior ML Engineer, Kalpataru Systems | Jun 2023 - Present\n- Reduced inference p99 latency from 200ms to 90ms with ONNX quantisation\n- Shipped a gradient boosted ranker for search relevance, improving NDCG at 10 by 31%\n- Cut model training time from 2 hours to under 90 minutes by moving the feature pipeline to Spark\nMachine Learning Engineer, Cygnus Retail | Aug 2020 - Feb 2023\n- Owned the churn propensity model that scores 2M customers nightly, lifting campaign conversion by 27%\n- Set up drift monitoring with population stability index alerts routed to PagerDuty\n- Cut model training time from 3 hours to under 20 minutes by moving the feature pipeline to Spark",
+        "[SKILLS] Python, PyTorch, scikit-learn, Machine Learning, MLflow, SQL, AWS SageMaker, Airflow, Feature Store",
+        "[SUMMARY] Senior ML Engineer with 6 years building and shipping production machine learning systems. Comfortable owning a model end to end, from feature pipeline to monitoring."
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 8 of 9 critical skills (Python, SQL, Machine Learning, PyTorch, MLflow). 6 years of experience against the 5+ asked for. Phd level education. No evidence of TensorFlow. Semantic fit 0.86, keyword fit 0.87.",
+      "missing_skills": [
+        "TensorFlow"
+      ],
+      "years_experience": 6.0,
+      "education_level": "phd",
+      "current_title": "Senior ML Engineer",
+      "score_components": {
+        "semantic": 0.86,
+        "keyword": 0.867,
+        "skill_coverage": 0.889,
+        "experience_fit": 0.98
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.747
+        },
+        {
+          "section": "skills",
+          "cosine": 0.76
+        },
+        {
+          "section": "summary",
+          "cosine": 0.761
+        }
+      ],
+      "_resume_id": "priya_rao.docx"
+    },
+    {
+      "candidate_name": "Meera Novak",
+      "resume_path": "data/resumes/meera_novak.pdf",
+      "match_score": 81.8,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "Machine Learning",
+        "PyTorch",
+        "MLflow",
+        "MLOps",
+        "Spark"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Senior ML Engineer, Finlark | Aug 2022 - Present\n- Owned the churn propensity model that scores 8M customers nightly, lifting campaign conversion by\n31%\n- Built an offline to online feature parity check that caught 4 silent training serving skews in one quarter\n- Reduced inference p99 latency from 200ms to 35ms with ONNX quantisation\nSenior ML Engineer, Finlark | Mar 2018 - Jul 2022\n- Shipped a gradient boosted ranker for search relevance, improving NDCG at 10 by 27%\n- Cut model training time from 3 hours to under 45 minutes by moving the feature pipeline to Spark\n- Set up drift monitoring with population stability index alerts routed to PagerDuty",
+        "[SKILLS] Python, PyTorch, scikit-learn, Machine Learning, MLflow, SQL, Weights and Biases, Spark, AWS\nSageMaker, Ray",
+        "[EXPERIENCE] - Set up drift monitoring with population stability index alerts routed to PagerDuty\nApplied Scientist, Vertex Insure | Aug 2015 - Apr 2018\n- Built an offline to online feature parity check that caught 6 silent training serving skews in one quarter\n- Set up drift monitoring with population stability index alerts routed to PagerDuty\n- Cut model training time from 6 hours to under 90 minutes by moving the feature pipeline to Spark"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 7 of 9 critical skills (Python, SQL, Machine Learning, PyTorch, MLflow). 11 years of experience against the 5+ asked for. Masters level education. No evidence of TensorFlow, Airflow. Semantic fit 0.85, keyword fit 0.77.",
+      "missing_skills": [
+        "TensorFlow",
+        "Airflow"
+      ],
+      "years_experience": 11.0,
+      "education_level": "masters",
+      "current_title": "Senior ML Engineer",
+      "score_components": {
+        "semantic": 0.849,
+        "keyword": 0.767,
+        "skill_coverage": 0.778,
+        "experience_fit": 0.88
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.737
+        },
+        {
+          "section": "skills",
+          "cosine": 0.741
+        },
+        {
+          "section": "experience",
+          "cosine": 0.678
+        },
+        {
+          "section": "summary",
+          "cosine": 0.76
+        }
+      ],
+      "_resume_id": "meera_novak.pdf"
+    },
+    {
+      "candidate_name": "Sneha Singh",
+      "resume_path": "data/resumes/sneha_singh.docx",
+      "match_score": 64.2,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "Machine Learning",
+        "Spark"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] - Built the north star metric tree that the leadership review has run on for 3 quarters\nSenior Data Scientist, Zeta Payments | Jun 2017 - Jul 2020\n- Built the north star metric tree that the leadership review has run on for 5 quarters\n- Wrote the switchback design used for all marketplace supply experiments\n- Found a 31% revenue leak in the checkout funnel through cohort and session level analysis",
+        "[EXPERIENCE] Senior Data Scientist, Nimbus Grid | Jan 2023 - Present\n- Built the north star metric tree that the leadership review has run on for 3 quarters\n- Designed and read out 9 experiments per quarter for the growth pod, including two pricing tests\n- Wrote the switchback design used for all marketplace supply experiments\nData Scientist, Kalpataru Systems | Jan 2020 - Feb 2023\n- Replaced a rules based fraud filter with a logistic model, dropping false positives by 22%\n- Designed and read out 14 experiments per quarter for the growth pod, including two pricing tests\n- Built the north star metric tree that the leadership review has run on for 3 quarters",
+        "[SKILLS] Python, SQL, Statistics, pandas, A/B Testing, Machine Learning, Looker, PySpark, Bayesian Methods"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 4 of 9 critical skills (Python, SQL, Machine Learning, Spark). 9 years of experience against the 5+ asked for. Masters level education. No evidence of PyTorch, TensorFlow, MLflow. Semantic fit 0.85, keyword fit 0.28.",
+      "missing_skills": [
+        "PyTorch",
+        "TensorFlow",
+        "MLflow",
+        "MLOps",
+        "Airflow"
+      ],
+      "years_experience": 9.0,
+      "education_level": "masters",
+      "current_title": "Senior Data Scientist",
+      "score_components": {
+        "semantic": 0.853,
+        "keyword": 0.276,
+        "skill_coverage": 0.444,
+        "experience_fit": 0.92
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.742
+        },
+        {
+          "section": "experience",
+          "cosine": 0.694
+        },
+        {
+          "section": "skills",
+          "cosine": 0.707
+        }
+      ],
+      "_resume_id": "sneha_singh.docx"
+    },
+    {
+      "candidate_name": "Laura Bhat",
+      "resume_path": "data/resumes/laura_bhat.pdf",
+      "match_score": 63.1,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "Spark",
+        "Airflow"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Senior Data Engineer, Orbital Media | Aug 2023 - Present\n- Own 6 Airflow DAGs feeding the warehouse, holding SLA hit rate above 99.5%\n- Migrated batch ETL to structured streaming, dropping data freshness from 6 hours to 4 minutes\n- Cut Snowflake spend by 27% through clustering keys and warehouse right sizing\nData Engineer, Zeta Payments | Aug 2021 - Feb 2023\n- Migrated batch ETL to structured streaming, dropping data freshness from 6 hours to 4 minutes\n- Built change data capture from 14 Postgres shards into Delta Lake using Debezium\n- Cut Snowflake spend by 12% through clustering keys and warehouse right sizing",
+        "[EXPERIENCE] - Cut Snowflake spend by 12% through clustering keys and warehouse right sizing\nSenior Data Engineer, Northwind Analytics | Jan 2018 - Apr 2021\n- Built change data capture from 14 Postgres shards into Delta Lake using Debezium\n- Standardised 1200 dbt models with tests and exposures, ending the metric duplication problem\n- Migrated batch ETL to structured streaming, dropping data freshness from 6 hours to 4 minutes",
+        "[SKILLS] Python, SQL, Spark, Airflow, dbt, Snowflake, Iceberg, Databricks, Redshift, AWS Glue, Flink"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 4 of 9 critical skills (Python, SQL, Spark, Airflow). 8 years of experience against the 5+ asked for. Masters level education. No evidence of Machine Learning, PyTorch, TensorFlow. Semantic fit 0.81, keyword fit 0.32.",
+      "missing_skills": [
+        "Machine Learning",
+        "PyTorch",
+        "TensorFlow",
+        "MLflow",
+        "MLOps"
+      ],
+      "years_experience": 8.0,
+      "education_level": "masters",
+      "current_title": "Senior Data Engineer",
+      "score_components": {
+        "semantic": 0.805,
+        "keyword": 0.319,
+        "skill_coverage": 0.444,
+        "experience_fit": 0.94
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.71
+        },
+        {
+          "section": "experience",
+          "cosine": 0.696
+        },
+        {
+          "section": "skills",
+          "cosine": 0.704
+        },
+        {
+          "section": "projects",
+          "cosine": 0.651
+        }
+      ],
+      "_resume_id": "laura_bhat.pdf"
+    },
+    {
+      "candidate_name": "Ananya Mehta",
+      "resume_path": "data/resumes/ananya_mehta.txt",
+      "match_score": 61.7,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "Machine Learning",
+        "Spark"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Senior Data Scientist, Trailhead Mobility | Mar 2022 - Present\n- Designed and read out 3 experiments per quarter for the growth pod, including two pricing tests\n- Found a 22% revenue leak in the checkout funnel through cohort and session level analysis\n- Built the north star metric tree that the leadership review has run on for 2 quarters\nProduct Data Scientist, Finlark | Jun 2019 - Jul 2022\n- Wrote the switchback design used for all marketplace supply experiments\n- Replaced a rules based fraud filter with a logistic model, dropping false positives by 31%\n- Built the north star metric tree that the leadership review has run on for 2 quarters",
+        "[SKILLS] Python, SQL, Statistics, pandas, A/B Testing, Machine Learning, dbt, Time Series, PySpark, Bayesian Methods",
+        "[PROJECTS] - Uplift modelling study on 300k users to decide who should receive a retention voucher\n- Bayesian hierarchical model for store level price elasticity across 14 regions"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 4 of 9 critical skills (Python, SQL, Machine Learning, Spark). 7 years of experience against the 5+ asked for. Phd level education. No evidence of PyTorch, TensorFlow, MLflow. Semantic fit 0.78, keyword fit 0.30.",
+      "missing_skills": [
+        "PyTorch",
+        "TensorFlow",
+        "MLflow",
+        "MLOps",
+        "Airflow"
+      ],
+      "years_experience": 7.0,
+      "education_level": "phd",
+      "current_title": "Senior Data Scientist",
+      "score_components": {
+        "semantic": 0.778,
+        "keyword": 0.296,
+        "skill_coverage": 0.444,
+        "experience_fit": 0.96
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.71
+        },
+        {
+          "section": "skills",
+          "cosine": 0.71
+        },
+        {
+          "section": "projects",
+          "cosine": 0.654
+        },
+        {
+          "section": "certifications",
+          "cosine": 0.623
+        }
+      ],
+      "_resume_id": "ananya_mehta.txt"
+    },
+    {
+      "candidate_name": "Chen Wei",
+      "resume_path": "data/resumes/chen_wei.docx",
+      "match_score": 58.7,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "Spark",
+        "Airflow"
+      ],
+      "relevant_excerpts": [
+        "[SKILLS] Python, SQL, Spark, Airflow, dbt, Snowflake, BigQuery, Terraform, Kafka",
+        "[EXPERIENCE] Data Engineer, Sunbird Telecom | Jan 2024 - Present\n- Built change data capture from 9 Postgres shards into Delta Lake using Debezium\n- Cut Snowflake spend by 27% through clustering keys and warehouse right sizing\n- Standardised 500 dbt models with tests and exposures, ending the metric duplication problem\nAnalytics Engineer, Northwind Analytics | Aug 2021 - Feb 2024\n- Own 9 Airflow DAGs feeding the warehouse, holding SLA hit rate above 99.5%\n- Cut Snowflake spend by 40% through clustering keys and warehouse right sizing\n- Built change data capture from 4 Postgres shards into Delta Lake using Debezium",
+        "[SUMMARY] Data Engineer with 5 years building batch and streaming pipelines. Treats data contracts and cost as first class concerns."
+      ],
+      "reasoning": "Strongest overlap in skills and experience. Covers 4 of 9 critical skills (Python, SQL, Spark, Airflow). 5 years of experience against the 5+ asked for. Bachelors level education. No evidence of Machine Learning, PyTorch, TensorFlow. Semantic fit 0.71, keyword fit 0.28.",
+      "missing_skills": [
+        "Machine Learning",
+        "PyTorch",
+        "TensorFlow",
+        "MLflow",
+        "MLOps"
+      ],
+      "years_experience": 5.0,
+      "education_level": "bachelors",
+      "current_title": "Data Engineer",
+      "score_components": {
+        "semantic": 0.709,
+        "keyword": 0.283,
+        "skill_coverage": 0.444,
+        "experience_fit": 1.0
+      },
+      "matched_sections": [
+        {
+          "section": "skills",
+          "cosine": 0.707
+        },
+        {
+          "section": "experience",
+          "cosine": 0.667
+        },
+        {
+          "section": "summary",
+          "cosine": 0.647
+        }
+      ],
+      "_resume_id": "chen_wei.docx"
+    },
+    {
+      "candidate_name": "Tanvi Fischer",
+      "resume_path": "data/resumes/tanvi_fischer.docx",
+      "match_score": 52.4,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Platform Engineer, Zeta Payments | Jun 2022 - Present\n- Introduced Celery based retry semantics that dropped webhook delivery failures by 40%\n- Led the FastAPI rewrite of the notification service, now sending 3M messages a month\n- Owned the migration from Django 3 to Django 5 across 9 repositories\nBackend Engineer, Bluepeak Logistics | Jun 2019 - Jul 2022\n- Owned the migration from Django 3 to Django 5 across 9 repositories\n- Killed 9 N+1 query hotspots found through pg_stat_statements, halving median response time\n- Led the FastAPI rewrite of the notification service, now sending 5M messages a month",
+        "[SKILLS] Python, Django, FastAPI, PostgreSQL, REST APIs, Celery, SQLAlchemy, AWS, Redis, GraphQL",
+        "[SUMMARY] Platform Engineer with 7 years building Python services and the tooling around them. Bias towards small, well tested services over frameworks."
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 2 of 9 critical skills (Python, SQL). 7 years of experience against the 5+ asked for. Bachelors level education. No evidence of Machine Learning, PyTorch, TensorFlow. Semantic fit 0.79, keyword fit 0.09.",
+      "missing_skills": [
+        "Machine Learning",
+        "PyTorch",
+        "TensorFlow",
+        "MLflow",
+        "MLOps",
+        "Spark",
+        "Airflow"
+      ],
+      "years_experience": 7.0,
+      "education_level": "bachelors",
+      "current_title": "Platform Engineer",
+      "score_components": {
+        "semantic": 0.79,
+        "keyword": 0.085,
+        "skill_coverage": 0.222,
+        "experience_fit": 0.96
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.727
+        },
+        {
+          "section": "skills",
+          "cosine": 0.68
+        },
+        {
+          "section": "summary",
+          "cosine": 0.67
+        }
+      ],
+      "_resume_id": "tanvi_fischer.docx"
+    },
+    {
+      "candidate_name": "Ravi Bello",
+      "resume_path": "data/resumes/ravi_bello.txt",
+      "match_score": 49.6,
+      "matched_skills": [
+        "SQL"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Product Manager, Sunbird Telecom | Jun 2024 - Present\n- Grew activation by 18% by reordering the onboarding flow after 9 user interviews\n- Owned the payments roadmap for a 5M user product across 14 squads\n- Wrote the specs and metrics for the partner API that now carries 12% of volume\nSenior Product Manager, Zeta Payments | Mar 2021 - Apr 2024\n- Ran the pricing rework that moved gross margin up 4 points\n- Wrote the specs and metrics for the partner API that now carries 40% of volume\n- Grew activation by 22% by reordering the onboarding flow after 4 user interviews"
+      ],
+      "reasoning": "Strongest overlap in experience. Covers 1 of 9 critical skills (SQL). 5 years of experience against the 5+ asked for. Bachelors level education. No evidence of Python, Machine Learning, PyTorch. Semantic fit 0.81, keyword fit 0.02.",
+      "missing_skills": [
+        "Python",
+        "Machine Learning",
+        "PyTorch",
+        "TensorFlow",
+        "MLflow",
+        "MLOps",
+        "Spark",
+        "Airflow"
+      ],
+      "years_experience": 5.0,
+      "education_level": "bachelors",
+      "current_title": "Product Manager",
+      "score_components": {
+        "semantic": 0.808,
+        "keyword": 0.024,
+        "skill_coverage": 0.111,
+        "experience_fit": 1.0
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.704
+        }
+      ],
+      "_resume_id": "ravi_bello.txt"
+    },
+    {
+      "candidate_name": "Neha Bose",
+      "resume_path": "data/resumes/neha_bose.pdf",
+      "match_score": 48.4,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Platform Engineer, Trailhead Mobility | Jun 2023 - Present\n- Owned the migration from Django 3 to Django 5 across 14 repositories\n- Led the FastAPI rewrite of the notification service, now sending 3M messages a month\n- Introduced Celery based retry semantics that dropped webhook delivery failures by 22%\nPlatform Engineer, Cygnus Retail | Mar 2019 - Nov 2023\n- Led the FastAPI rewrite of the notification service, now sending 12M messages a month\n- Owned the migration from Django 3 to Django 5 across 9 repositories\n- Wrote the async ingestion layer that handles 8k concurrent websocket clients\nSenior Software Engineer, Nimbus Grid | Aug 2016 - Feb 2019\n- Owned the migration from Django 3 to Django 5 across 14 repositories\n- Wrote the async ingestion layer that handles 12k concurrent websocket clients\n- Led the FastAPI rewrite of the notification service, now sending 5M messages a month",
+        "[SKILLS] Python, Django, FastAPI, PostgreSQL, REST APIs, Celery, SQLAlchemy, RabbitMQ, Terraform",
+        "[SUMMARY] Platform Engineer with 10 years building Python services and the tooling around them. Bias towards\nsmall, well tested services over frameworks."
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 2 of 9 critical skills (Python, SQL). 10 years of experience against the 5+ asked for. Bachelors level education. No evidence of Machine Learning, PyTorch, TensorFlow. Semantic fit 0.72, keyword fit 0.08.",
+      "missing_skills": [
+        "Machine Learning",
+        "PyTorch",
+        "TensorFlow",
+        "MLflow",
+        "MLOps",
+        "Spark",
+        "Airflow"
+      ],
+      "years_experience": 10.0,
+      "education_level": "bachelors",
+      "current_title": "Platform Engineer",
+      "score_components": {
+        "semantic": 0.717,
+        "keyword": 0.079,
+        "skill_coverage": 0.222,
+        "experience_fit": 0.9
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.678
+        },
+        {
+          "section": "skills",
+          "cosine": 0.68
+        },
+        {
+          "section": "summary",
+          "cosine": 0.661
+        }
+      ],
+      "_resume_id": "neha_bose.pdf"
+    }
+  ],
+  "filtered_out": [
+    {
+      "candidate_name": "Kabir Tanaka",
+      "resume_path": "data/resumes/kabir_tanaka.docx",
+      "match_score": 78.5,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "Machine Learning",
+        "PyTorch",
+        "MLflow",
+        "MLOps",
+        "Spark",
+        "Airflow"
+      ],
+      "relevant_excerpts": [
+        "[SKILLS] Python, PyTorch, scikit-learn, Machine Learning, MLflow, SQL, Airflow, Weights and Biases, AWS SageMaker, Feature Store",
+        "[EXPERIENCE] Machine Learning Engineer, Sunbird Telecom | Jan 2024 - Present\n- Reduced inference p99 latency from 300ms to 20ms with ONNX quantisation\n- Cut model training time from 4 hours to under 90 minutes by moving the feature pipeline to Spark\n- Built an offline to online feature parity check that caught 6 silent training serving skews in one quarter",
+        "[SUMMARY] Machine Learning Engineer with 2 years building and shipping production machine learning systems. Comfortable owning a model end to end, from feature pipeline to monitoring."
+      ],
+      "reasoning": "Strongest overlap in skills and experience. Covers 8 of 9 critical skills (Python, SQL, Machine Learning, PyTorch, MLflow). 2 years, short of the 5+ asked for. Masters level education. No evidence of TensorFlow. Semantic fit 0.82, keyword fit 0.77.",
+      "missing_skills": [
+        "TensorFlow"
+      ],
+      "years_experience": 2.0,
+      "education_level": "masters",
+      "current_title": "Machine Learning Engineer",
+      "score_components": {
+        "semantic": 0.817,
+        "keyword": 0.773,
+        "skill_coverage": 0.889,
+        "experience_fit": 0.4
+      },
+      "matched_sections": [
+        {
+          "section": "skills",
+          "cosine": 0.757
+        },
+        {
+          "section": "experience",
+          "cosine": 0.709
+        },
+        {
+          "section": "summary",
+          "cosine": 0.768
+        },
+        {
+          "section": "projects",
+          "cosine": 0.66
+        }
+      ],
+      "_resume_id": "kabir_tanaka.docx",
+      "filtered_out_because": [
+        "2 years experience, needs 5+"
+      ]
+    },
+    {
+      "candidate_name": "Rohan Krishnan",
+      "resume_path": "data/resumes/rohan_krishnan.txt",
+      "match_score": 76.4,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "Machine Learning",
+        "PyTorch",
+        "MLflow",
+        "MLOps",
+        "Airflow"
+      ],
+      "relevant_excerpts": [
+        "[SKILLS] Python, PyTorch, scikit-learn, Machine Learning, MLflow, SQL, Ray, Feature Store, AWS SageMaker, Airflow, Weights and Biases",
+        "[EXPERIENCE] Machine Learning Engineer, Sunbird Telecom | Jan 2023 - Present\n- Shipped a gradient boosted ranker for search relevance, improving NDCG at 10 by 18%\n- Set up drift monitoring with population stability index alerts routed to PagerDuty\n- Owned the churn propensity model that scores 2M customers nightly, lifting campaign conversion by 12%",
+        "[SUMMARY] Machine Learning Engineer with 3 years building and shipping production machine learning systems. Comfortable owning a model end to end, from feature pipeline to monitoring."
+      ],
+      "reasoning": "Strongest overlap in skills and experience. Covers 7 of 9 critical skills (Python, SQL, Machine Learning, PyTorch, MLflow). 3 years, short of the 5+ asked for. Bachelors level education. No evidence of TensorFlow, Spark. Semantic fit 0.80, keyword fit 0.75.",
+      "missing_skills": [
+        "TensorFlow",
+        "Spark"
+      ],
+      "years_experience": 3.0,
+      "education_level": "bachelors",
+      "current_title": "Machine Learning Engineer",
+      "score_components": {
+        "semantic": 0.797,
+        "keyword": 0.754,
+        "skill_coverage": 0.778,
+        "experience_fit": 0.6
+      },
+      "matched_sections": [
+        {
+          "section": "skills",
+          "cosine": 0.749
+        },
+        {
+          "section": "experience",
+          "cosine": 0.677
+        },
+        {
+          "section": "summary",
+          "cosine": 0.763
+        },
+        {
+          "section": "projects",
+          "cosine": 0.589
+        }
+      ],
+      "_resume_id": "rohan_krishnan.txt",
+      "filtered_out_because": [
+        "3 years experience, needs 5+"
+      ]
+    },
+    {
+      "candidate_name": "Miguel Petrova",
+      "resume_path": "data/resumes/miguel_petrova.txt",
+      "match_score": 52.8,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "Spark",
+        "Airflow"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Data Engineer, Orbital Media | Aug 2023 - Present\n- Built change data capture from 9 Postgres shards into Delta Lake using Debezium\n- Migrated batch ETL to structured streaming, dropping data freshness from 6 hours to 4 minutes\n- Cut Snowflake spend by 27% through clustering keys and warehouse right sizing",
+        "[SKILLS] Python, SQL, Spark, Airflow, dbt, Snowflake, Flink, Iceberg, AWS Glue, Delta Lake",
+        "[SUMMARY] Data Engineer with 3 years building batch and streaming pipelines. Treats data contracts and cost as first class concerns."
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 4 of 9 critical skills (Python, SQL, Spark, Airflow). 3 years, short of the 5+ asked for. Bachelors level education. No evidence of Machine Learning, PyTorch, TensorFlow. Semantic fit 0.68, keyword fit 0.25.",
+      "missing_skills": [
+        "Machine Learning",
+        "PyTorch",
+        "TensorFlow",
+        "MLflow",
+        "MLOps"
+      ],
+      "years_experience": 3.0,
+      "education_level": "bachelors",
+      "current_title": "Data Engineer",
+      "score_components": {
+        "semantic": 0.681,
+        "keyword": 0.251,
+        "skill_coverage": 0.444,
+        "experience_fit": 0.6
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.657
+        },
+        {
+          "section": "skills",
+          "cosine": 0.69
+        },
+        {
+          "section": "summary",
+          "cosine": 0.627
+        }
+      ],
+      "_resume_id": "miguel_petrova.txt",
+      "filtered_out_because": [
+        "3 years experience, needs 5+"
+      ]
+    },
+    {
+      "candidate_name": "Vikram Verma",
+      "resume_path": "data/resumes/vikram_verma.pdf",
+      "match_score": 52.0,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "Machine Learning"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Data Scientist, Helios Health | Jan 2024 - Present\n- Wrote the switchback design used for all marketplace supply experiments\n- Found a 12% revenue leak in the checkout funnel through cohort and session level analysis\n- Replaced a rules based fraud filter with a logistic model, dropping false positives by 12%\nSenior Data Scientist, Northwind Analytics | Jun 2022 - Nov 2024\n- Wrote the switchback design used for all marketplace supply experiments\n- Replaced a rules based fraud filter with a logistic model, dropping false positives by 31%\n- Found a 12% revenue leak in the checkout funnel through cohort and session level analysis",
+        "[SKILLS] Python, SQL, Statistics, pandas, A/B Testing, Machine Learning, R, Causal Inference, Snowflake, Time\nSeries",
+        "[CERTIFICATIONS] - Deep Learning Specialization, Coursera"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 3 of 9 critical skills (Python, SQL, Machine Learning). 4 years, short of the 5+ asked for. Masters level education. No evidence of PyTorch, TensorFlow, MLflow. Semantic fit 0.71, keyword fit 0.19.",
+      "missing_skills": [
+        "PyTorch",
+        "TensorFlow",
+        "MLflow",
+        "MLOps",
+        "Spark",
+        "Airflow"
+      ],
+      "years_experience": 4.0,
+      "education_level": "masters",
+      "current_title": "Data Scientist",
+      "score_components": {
+        "semantic": 0.708,
+        "keyword": 0.192,
+        "skill_coverage": 0.333,
+        "experience_fit": 0.8
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.693
+        },
+        {
+          "section": "skills",
+          "cosine": 0.691
+        },
+        {
+          "section": "certifications",
+          "cosine": 0.623
+        }
+      ],
+      "_resume_id": "vikram_verma.pdf",
+      "filtered_out_because": [
+        "4 years experience, needs 5+"
+      ]
+    },
+    {
+      "candidate_name": "Siddharth Lin",
+      "resume_path": "data/resumes/siddharth_lin.txt",
+      "match_score": 50.5,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Backend Engineer, Trailhead Mobility | Mar 2024 - Present\n- Owned the migration from Django 3 to Django 5 across 3 repositories\n- Wrote the async ingestion layer that handles 3k concurrent websocket clients\n- Killed 9 N+1 query hotspots found through pg_stat_statements, halving median response time\nSenior Software Engineer, Zeta Payments | Aug 2022 - Feb 2024\n- Introduced Celery based retry semantics that dropped webhook delivery failures by 27%\n- Killed 3 N+1 query hotspots found through pg_stat_statements, halving median response time\n- Owned the migration from Django 3 to Django 5 across 14 repositories",
+        "[SKILLS] Python, Django, FastAPI, PostgreSQL, REST APIs, Celery, Redis, GraphQL, SQLAlchemy, gRPC, Kubernetes",
+        "[SUMMARY] Backend Engineer with 4 years building Python services and the tooling around them. Bias towards small, well tested services over frameworks."
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 2 of 9 critical skills (Python, SQL). 4 years, short of the 5+ asked for. Masters level education. No evidence of Machine Learning, PyTorch, TensorFlow. Semantic fit 0.78, keyword fit 0.09.",
+      "missing_skills": [
+        "Machine Learning",
+        "PyTorch",
+        "TensorFlow",
+        "MLflow",
+        "MLOps",
+        "Spark",
+        "Airflow"
+      ],
+      "years_experience": 4.0,
+      "education_level": "masters",
+      "current_title": "Backend Engineer",
+      "score_components": {
+        "semantic": 0.783,
+        "keyword": 0.085,
+        "skill_coverage": 0.222,
+        "experience_fit": 0.8
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.721
+        },
+        {
+          "section": "skills",
+          "cosine": 0.677
+        },
+        {
+          "section": "summary",
+          "cosine": 0.681
+        }
+      ],
+      "_resume_id": "siddharth_lin.txt",
+      "filtered_out_because": [
+        "4 years experience, needs 5+"
+      ]
+    },
+    {
+      "candidate_name": "Arjun Alvarez",
+      "resume_path": "data/resumes/arjun_alvarez.txt",
+      "match_score": 49.3,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "Machine Learning"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Data Scientist, Kalpataru Systems | Jan 2024 - Present\n- Found a 22% revenue leak in the checkout funnel through cohort and session level analysis\n- Designed and read out 9 experiments per quarter for the growth pod, including two pricing tests\n- Wrote the switchback design used for all marketplace supply experiments",
+        "[SKILLS] Python, SQL, Statistics, pandas, A/B Testing, Machine Learning, Snowflake, Bayesian Methods, R, Time Series, dbt"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 3 of 9 critical skills (Python, SQL, Machine Learning). 2 years, short of the 5+ asked for. Bachelors level education. No evidence of PyTorch, TensorFlow, MLflow. Semantic fit 0.75, keyword fit 0.16.",
+      "missing_skills": [
+        "PyTorch",
+        "TensorFlow",
+        "MLflow",
+        "MLOps",
+        "Spark",
+        "Airflow"
+      ],
+      "years_experience": 2.0,
+      "education_level": "bachelors",
+      "current_title": "Data Scientist",
+      "score_components": {
+        "semantic": 0.75,
+        "keyword": 0.159,
+        "skill_coverage": 0.333,
+        "experience_fit": 0.4
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.678
+        },
+        {
+          "section": "skills",
+          "cosine": 0.698
+        }
+      ],
+      "_resume_id": "arjun_alvarez.txt",
+      "filtered_out_because": [
+        "2 years experience, needs 5+"
+      ]
+    },
+    {
+      "candidate_name": "Rahul Desai",
+      "resume_path": "data/resumes/rahul_desai.docx",
+      "match_score": 47.1,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Backend Engineer, Zeta Payments | Aug 2024 - Present\n- Wrote the async ingestion layer that handles 12k concurrent websocket clients\n- Owned the migration from Django 3 to Django 5 across 6 repositories\n- Introduced Celery based retry semantics that dropped webhook delivery failures by 31%",
+        "[SKILLS] Python, Django, FastAPI, PostgreSQL, REST APIs, Celery, Terraform, Kubernetes, pytest, RabbitMQ",
+        "[SUMMARY] Backend Engineer with 2 years building Python services and the tooling around them. Bias towards small, well tested services over frameworks."
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 2 of 9 critical skills (Python, SQL). 2 years, short of the 5+ asked for. Bachelors level education. No evidence of Machine Learning, PyTorch, TensorFlow. Semantic fit 0.79, keyword fit 0.09.",
+      "missing_skills": [
+        "Machine Learning",
+        "PyTorch",
+        "TensorFlow",
+        "MLflow",
+        "MLOps",
+        "Spark",
+        "Airflow"
+      ],
+      "years_experience": 2.0,
+      "education_level": "bachelors",
+      "current_title": "Backend Engineer",
+      "score_components": {
+        "semantic": 0.794,
+        "keyword": 0.09,
+        "skill_coverage": 0.222,
+        "experience_fit": 0.4
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.729
+        },
+        {
+          "section": "skills",
+          "cosine": 0.669
+        },
+        {
+          "section": "summary",
+          "cosine": 0.682
+        }
+      ],
+      "_resume_id": "rahul_desai.docx",
+      "filtered_out_because": [
+        "2 years experience, needs 5+"
+      ]
+    },
+    {
+      "candidate_name": "Karthik Kulkarni",
+      "resume_path": "data/resumes/karthik_kulkarni.pdf",
+      "match_score": 43.2,
+      "matched_skills": [
+        "SQL"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Backend Engineer, Vertex Insure | Aug 2023 - Present\n- Raised unit test coverage on the ledger module from 427% to 87%\n- Handled 8k requests per second on the order service by adding Redis read through caching\n- Moved cross service messaging to Kafka with exactly once semantics for settlement events"
+      ],
+      "reasoning": "Strongest overlap in experience. Covers 1 of 9 critical skills (SQL). 3 years, short of the 5+ asked for. Bachelors level education. No evidence of Python, Machine Learning, PyTorch. Semantic fit 0.76, keyword fit 0.02.",
+      "missing_skills": [
+        "Python",
+        "Machine Learning",
+        "PyTorch",
+        "TensorFlow",
+        "MLflow",
+        "MLOps",
+        "Spark",
+        "Airflow"
+      ],
+      "years_experience": 3.0,
+      "education_level": "bachelors",
+      "current_title": "Backend Engineer",
+      "score_components": {
+        "semantic": 0.756,
+        "keyword": 0.023,
+        "skill_coverage": 0.111,
+        "experience_fit": 0.6
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.678
+        }
+      ],
+      "_resume_id": "karthik_kulkarni.pdf",
+      "filtered_out_because": [
+        "3 years experience, needs 5+"
+      ]
+    },
+    {
+      "candidate_name": "Omar Menon",
+      "resume_path": "data/resumes/omar_menon.pdf",
+      "match_score": 33.2,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "relevant_excerpts": [
+        "[PROJECTS] - Test data factory service that seeds isolated tenants for every CI run\n- Playwright based visual regression harness with per component screenshot baselines",
+        "[SUMMARY] QA Engineer with 3 years in test automation. Believes a slow flaky suite is worse than no suite at all."
+      ],
+      "reasoning": "Strongest overlap in projects and summary. Covers 2 of 9 critical skills (Python, SQL). 3 years, short of the 5+ asked for. Bachelors level education. No evidence of Machine Learning, PyTorch, TensorFlow. Semantic fit 0.45, keyword fit 0.07.",
+      "missing_skills": [
+        "Machine Learning",
+        "PyTorch",
+        "TensorFlow",
+        "MLflow",
+        "MLOps",
+        "Spark",
+        "Airflow"
+      ],
+      "years_experience": 3.0,
+      "education_level": "bachelors",
+      "current_title": "QA Engineer",
+      "score_components": {
+        "semantic": 0.45,
+        "keyword": 0.072,
+        "skill_coverage": 0.222,
+        "experience_fit": 0.6
+      },
+      "matched_sections": [
+        {
+          "section": "projects",
+          "cosine": 0.591
+        },
+        {
+          "section": "summary",
+          "cosine": 0.585
+        }
+      ],
+      "_resume_id": "omar_menon.pdf",
+      "filtered_out_because": [
+        "3 years experience, needs 5+"
+      ]
+    },
+    {
+      "candidate_name": "Daniel Chatterjee",
+      "resume_path": "data/resumes/daniel_chatterjee.txt",
+      "match_score": 12.2,
+      "matched_skills": [
+        "Spark"
+      ],
+      "relevant_excerpts": [],
+      "reasoning": "Covers 1 of 9 critical skills (Spark). 4 years, short of the 5+ asked for. Bachelors level education. No evidence of Python, SQL, Machine Learning. Semantic fit 0.00, keyword fit 0.07.",
+      "missing_skills": [
+        "Python",
+        "SQL",
+        "Machine Learning",
+        "PyTorch",
+        "TensorFlow",
+        "MLflow",
+        "MLOps",
+        "Airflow"
+      ],
+      "years_experience": 4.0,
+      "education_level": "bachelors",
+      "current_title": "Frontend Engineer",
+      "score_components": {
+        "semantic": 0.0,
+        "keyword": 0.071,
+        "skill_coverage": 0.111,
+        "experience_fit": 0.8
+      },
+      "matched_sections": [],
+      "_resume_id": "daniel_chatterjee.txt",
+      "filtered_out_because": [
+        "4 years experience, needs 5+"
+      ]
+    }
+  ]
+}
