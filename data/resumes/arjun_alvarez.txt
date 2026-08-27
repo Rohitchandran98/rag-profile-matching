@@ -1,0 +1,25 @@
+Arjun Alvarez
+Data Scientist | Hyderabad, India | arjun.alvarez@example.com | +91 9824005975
+linkedin.com/in/arjun-alvarez
+
+SUMMARY
+Data Scientist with 2 years turning messy product data into decisions. Strongest in experimentation and causal questions where the answer changes a roadmap.
+
+SKILLS
+Python, SQL, Statistics, pandas, A/B Testing, Machine Learning, Snowflake, Bayesian Methods, R, Time Series, dbt
+
+EXPERIENCE
+Data Scientist, Kalpataru Systems | Jan 2024 - Present
+- Found a 22% revenue leak in the checkout funnel through cohort and session level analysis
+- Designed and read out 9 experiments per quarter for the growth pod, including two pricing tests
+- Wrote the switchback design used for all marketplace supply experiments
+
+PROJECTS
+- Bayesian hierarchical model for store level price elasticity across 14 regions
+- Self serve cohort dashboard in Looker that cut ad hoc analyst requests by half
+
+EDUCATION
+B.E. in Information Technology, Manipal Institute of Technology, 2024
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect

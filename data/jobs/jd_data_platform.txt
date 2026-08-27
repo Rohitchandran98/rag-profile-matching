@@ -1,0 +1,22 @@
+Senior Data Engineer
+Northwind Analytics | Hyderabad, India
+
+You will own the pipelines behind every executive dashboard and every ML feature table in
+the company.
+
+What you will do
+- Build batch and streaming pipelines with Spark and Airflow
+- Model the warehouse in dbt on Snowflake, with tests and clear ownership
+- Bring change data capture from operational Postgres into the lakehouse
+- Keep warehouse cost per query going down while volume goes up
+
+Must have
+- 5+ years in data engineering with strong Python and SQL
+- Production experience with Spark and a workflow orchestrator such as Airflow
+- Dimensional modelling and dbt
+- Cloud warehouse experience, Snowflake, BigQuery or Redshift
+
+Nice to have
+- Kafka or Debezium based CDC
+- Delta Lake or Iceberg table maintenance
+- Cost attribution and FinOps for data

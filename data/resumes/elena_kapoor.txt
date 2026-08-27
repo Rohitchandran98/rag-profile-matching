@@ -1,0 +1,35 @@
+Elena Kapoor
+SDET | Chennai, India | elena.kapoor@example.com | +91 9505274098
+linkedin.com/in/elena-kapoor
+
+SUMMARY
+SDET with 8 years in test automation. Believes a slow flaky suite is worse than no suite at all.
+
+SKILLS
+Selenium, Python, Test Automation, API Testing, Postman, SQL, Jenkins, Appium, TestNG, Locust, Java
+
+EXPERIENCE
+SDET, Northwind Analytics | Jun 2023 - Present
+- Ran load tests to 8k concurrent users and found the connection pool ceiling before launch
+- Set up contract tests between 3 services that catch breaking schema changes at PR time
+- Cut the flaky test rate from 112% to under 2% by fixing waits and test data isolation
+
+QA Engineer, Northwind Analytics | Mar 2021 - Jul 2023
+- Ran load tests to 12k concurrent users and found the connection pool ceiling before launch
+- Set up contract tests between 4 services that catch breaking schema changes at PR time
+- Built a regression suite of 1200 automated cases, cutting release testing from 5 days to 35 hours
+
+QA Engineer, Sunbird Telecom | Aug 2018 - Feb 2021
+- Ran load tests to 8k concurrent users and found the connection pool ceiling before launch
+- Set up contract tests between 9 services that catch breaking schema changes at PR time
+- Built a regression suite of 800 automated cases, cutting release testing from 5 days to 45 hours
+
+PROJECTS
+- Test data factory service that seeds isolated tenants for every CI run
+- Playwright based visual regression harness with per component screenshot baselines
+
+EDUCATION
+B.Tech in Electronics, VIT Vellore, 2017
+
+CERTIFICATIONS
+- Google Professional Data Engineer

@@ -1,0 +1,839 @@
+{
+  "job_description": "Backend Engineer, Payments Platform\nFinlark | Pune, India\n\nThe team owns settlement, refunds and the ledger. Correctness matters more than raw\nthroughput here, though we need both.\n\nResponsibilities\n- Build and operate microservices that move money, with strong idempotency guarantees\n- Work with Kafka for event driven flows between services\n- Model data carefully in PostgreSQL and keep migrations boring\n- Own your services in production, including on call\n\nMust have\n- 4+ years building backend services with Java and Spring Boot, or a Python equivalent\n- Solid grasp of REST API design and microservice boundaries\n- PostgreSQL or another relational database at scale\n- Experience with Docker and container orchestration\n\nNice to have\n- Kafka, Redis, gRPC\n- Payments, ledgers, or any domain where reconciliation is part of the job",
+  "job_title": "Backend Engineer, Payments Platform",
+  "retrieval": {
+    "mode": "hybrid",
+    "top_k": 10,
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "critical_skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Spring Boot",
+      "REST APIs",
+      "Microservices",
+      "Docker"
+    ],
+    "min_years": 4,
+    "candidates_considered": 33,
+    "candidates_filtered_out": 8,
+    "latency_ms": 206.2
+  },
+  "top_matches": [
+    {
+      "candidate_name": "Nikhil Nair",
+      "resume_path": "data/resumes/nikhil_nair.docx",
+      "match_score": 90.8,
+      "matched_skills": [
+        "Java",
+        "SQL",
+        "Spring Boot",
+        "REST APIs",
+        "Microservices",
+        "Docker"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Backend Engineer, Sunbird Telecom | Aug 2024 - Present\n- Handled 12k requests per second on the order service by adding Redis read through caching\n- Broke a 5 year old payments monolith into 3 Spring Boot services with a zero downtime cutover\n- Moved cross service messaging to Kafka with exactly once semantics for settlement events\nSoftware Engineer II, Northwind Analytics | Jan 2021 - Feb 2024\n- Raised unit test coverage on the ledger module from 431% to 87%\n- Broke a 3 year old payments monolith into 4 Spring Boot services with a zero downtime cutover\n- Moved cross service messaging to Kafka with exactly once semantics for settlement events",
+        "[SKILLS] Java, Spring Boot, Microservices, PostgreSQL, Kafka, REST APIs, Docker, Kubernetes, Hibernate, RabbitMQ, Maven",
+        "[PROJECTS] - Multi tenant rate limiter as a Spring filter backed by Redis token buckets\n- Idempotent refund service that reconciles against the PSP ledger every 15 minutes"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 6 of 7 critical skills (Java, SQL, Spring Boot, REST APIs, Microservices). 5 years of experience against the 4+ asked for. Bachelors level education. No evidence of Python. Semantic fit 0.91, keyword fit 0.94.",
+      "missing_skills": [
+        "Python"
+      ],
+      "years_experience": 5.0,
+      "education_level": "bachelors",
+      "current_title": "Backend Engineer",
+      "score_components": {
+        "semantic": 0.906,
+        "keyword": 0.942,
+        "skill_coverage": 0.857,
+        "experience_fit": 0.98
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.774
+        },
+        {
+          "section": "skills",
+          "cosine": 0.783
+        },
+        {
+          "section": "projects",
+          "cosine": 0.717
+        },
+        {
+          "section": "summary",
+          "cosine": 0.693
+        }
+      ],
+      "_resume_id": "nikhil_nair.docx"
+    },
+    {
+      "candidate_name": "Divya Farouk",
+      "resume_path": "data/resumes/divya_farouk.pdf",
+      "match_score": 87.9,
+      "matched_skills": [
+        "Java",
+        "SQL",
+        "Spring Boot",
+        "REST APIs",
+        "Microservices"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Senior Backend Engineer, Helios Health | Mar 2023 - Present\n- Moved cross service messaging to Kafka with exactly once semantics for settlement events\n- Broke a 3 year old payments monolith into 4 Spring Boot services with a zero downtime cutover\n- Brought p99 latency on the catalogue API from 200ms down to 35ms\nSenior Backend Engineer, Finlark | Jun 2020 - Apr 2023\n- Moved cross service messaging to Kafka with exactly once semantics for settlement events\n- Raised unit test coverage on the ledger module from 422% to 87%\n- Handled 8k requests per second on the order service by adding Redis read through caching",
+        "[SKILLS] Java, Spring Boot, Microservices, PostgreSQL, Kafka, REST APIs, Redis, Cassandra, Hibernate",
+        "[EXPERIENCE] - Handled 8k requests per second on the order service by adding Redis read through caching\nSoftware Engineer II, Cygnus Retail | Jun 2017 - Jul 2020\n- Brought p99 latency on the catalogue API from 600ms down to 35ms\n- Broke a 5 year old payments monolith into 4 Spring Boot services with a zero downtime cutover\n- Handled 5k requests per second on the order service by adding Redis read through caching"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 5 of 7 critical skills (Java, SQL, Spring Boot, REST APIs, Microservices). 9 years of experience against the 4+ asked for. Bachelors level education. No evidence of Python, Docker. Semantic fit 1.00, keyword fit 0.80.",
+      "missing_skills": [
+        "Python",
+        "Docker"
+      ],
+      "years_experience": 9.0,
+      "education_level": "bachelors",
+      "current_title": "Senior Backend Engineer",
+      "score_components": {
+        "semantic": 1.0,
+        "keyword": 0.8,
+        "skill_coverage": 0.714,
+        "experience_fit": 0.9
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.826
+        },
+        {
+          "section": "skills",
+          "cosine": 0.786
+        },
+        {
+          "section": "experience",
+          "cosine": 0.717
+        },
+        {
+          "section": "projects",
+          "cosine": 0.717
+        }
+      ],
+      "_resume_id": "divya_farouk.pdf"
+    },
+    {
+      "candidate_name": "Ishita Gupta",
+      "resume_path": "data/resumes/ishita_gupta.txt",
+      "match_score": 85.6,
+      "matched_skills": [
+        "Java",
+        "SQL",
+        "Spring Boot",
+        "REST APIs",
+        "Microservices"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Senior Backend Engineer, Vertex Insure | Aug 2022 - Present\n- Moved cross service messaging to Kafka with exactly once semantics for settlement events\n- Handled 3k requests per second on the order service by adding Redis read through caching\n- Broke a 3 year old payments monolith into 14 Spring Boot services with a zero downtime cutover\nSenior Backend Engineer, Bluepeak Logistics | Aug 2018 - Apr 2022\n- Brought p99 latency on the catalogue API from 600ms down to 35ms\n- Handled 2k requests per second on the order service by adding Redis read through caching\n- Raised unit test coverage on the ledger module from 418% to 87%",
+        "[EXPERIENCE] - Raised unit test coverage on the ledger module from 418% to 87%\nBackend Engineer, Kalpataru Systems | Jun 2014 - Jul 2018\n- Handled 2k requests per second on the order service by adding Redis read through caching\n- Moved cross service messaging to Kafka with exactly once semantics for settlement events\n- Brought p99 latency on the catalogue API from 400ms down to 90ms",
+        "[SKILLS] Java, Spring Boot, Microservices, PostgreSQL, Kafka, REST APIs, Elasticsearch, Redis, Maven, Hibernate"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 5 of 7 critical skills (Java, SQL, Spring Boot, REST APIs, Microservices). 12 years of experience against the 4+ asked for. Masters level education. No evidence of Python, Docker. Semantic fit 0.96, keyword fit 0.80.",
+      "missing_skills": [
+        "Python",
+        "Docker"
+      ],
+      "years_experience": 12.0,
+      "education_level": "masters",
+      "current_title": "Senior Backend Engineer",
+      "score_components": {
+        "semantic": 0.963,
+        "keyword": 0.8,
+        "skill_coverage": 0.714,
+        "experience_fit": 0.84
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.79
+        },
+        {
+          "section": "experience",
+          "cosine": 0.771
+        },
+        {
+          "section": "skills",
+          "cosine": 0.785
+        },
+        {
+          "section": "projects",
+          "cosine": 0.682
+        }
+      ],
+      "_resume_id": "ishita_gupta.txt"
+    },
+    {
+      "candidate_name": "Siddharth Lin",
+      "resume_path": "data/resumes/siddharth_lin.txt",
+      "match_score": 62.5,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "REST APIs"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Backend Engineer, Trailhead Mobility | Mar 2024 - Present\n- Owned the migration from Django 3 to Django 5 across 3 repositories\n- Wrote the async ingestion layer that handles 3k concurrent websocket clients\n- Killed 9 N+1 query hotspots found through pg_stat_statements, halving median response time\nSenior Software Engineer, Zeta Payments | Aug 2022 - Feb 2024\n- Introduced Celery based retry semantics that dropped webhook delivery failures by 27%\n- Killed 3 N+1 query hotspots found through pg_stat_statements, halving median response time\n- Owned the migration from Django 3 to Django 5 across 14 repositories",
+        "[SKILLS] Python, Django, FastAPI, PostgreSQL, REST APIs, Celery, Redis, GraphQL, SQLAlchemy, gRPC, Kubernetes",
+        "[SUMMARY] Backend Engineer with 4 years building Python services and the tooling around them. Bias towards small, well tested services over frameworks."
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 3 of 7 critical skills (Python, SQL, REST APIs). 4 years of experience against the 4+ asked for. Masters level education. No evidence of Java, Spring Boot, Microservices. Semantic fit 0.84, keyword fit 0.20.",
+      "missing_skills": [
+        "Java",
+        "Spring Boot",
+        "Microservices",
+        "Docker"
+      ],
+      "years_experience": 4.0,
+      "education_level": "masters",
+      "current_title": "Backend Engineer",
+      "score_components": {
+        "semantic": 0.84,
+        "keyword": 0.198,
+        "skill_coverage": 0.429,
+        "experience_fit": 1.0
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.735
+        },
+        {
+          "section": "skills",
+          "cosine": 0.751
+        },
+        {
+          "section": "summary",
+          "cosine": 0.759
+        },
+        {
+          "section": "projects",
+          "cosine": 0.663
+        }
+      ],
+      "_resume_id": "siddharth_lin.txt"
+    },
+    {
+      "candidate_name": "Tanvi Fischer",
+      "resume_path": "data/resumes/tanvi_fischer.docx",
+      "match_score": 60.2,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "REST APIs"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Platform Engineer, Zeta Payments | Jun 2022 - Present\n- Introduced Celery based retry semantics that dropped webhook delivery failures by 40%\n- Led the FastAPI rewrite of the notification service, now sending 3M messages a month\n- Owned the migration from Django 3 to Django 5 across 9 repositories\nBackend Engineer, Bluepeak Logistics | Jun 2019 - Jul 2022\n- Owned the migration from Django 3 to Django 5 across 9 repositories\n- Killed 9 N+1 query hotspots found through pg_stat_statements, halving median response time\n- Led the FastAPI rewrite of the notification service, now sending 5M messages a month",
+        "[SKILLS] Python, Django, FastAPI, PostgreSQL, REST APIs, Celery, SQLAlchemy, AWS, Redis, GraphQL",
+        "[PROJECTS] - Internal feature flag service with a Postgres backed audit log and a small React console\n- Job scheduler with cron expressions, backpressure and dead letter handling"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 3 of 7 critical skills (Python, SQL, REST APIs). 7 years of experience against the 4+ asked for. Bachelors level education. No evidence of Java, Spring Boot, Microservices. Semantic fit 0.80, keyword fit 0.20.",
+      "missing_skills": [
+        "Java",
+        "Spring Boot",
+        "Microservices",
+        "Docker"
+      ],
+      "years_experience": 7.0,
+      "education_level": "bachelors",
+      "current_title": "Platform Engineer",
+      "score_components": {
+        "semantic": 0.803,
+        "keyword": 0.198,
+        "skill_coverage": 0.429,
+        "experience_fit": 0.94
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.718
+        },
+        {
+          "section": "skills",
+          "cosine": 0.74
+        },
+        {
+          "section": "projects",
+          "cosine": 0.676
+        },
+        {
+          "section": "summary",
+          "cosine": 0.708
+        }
+      ],
+      "_resume_id": "tanvi_fischer.docx"
+    },
+    {
+      "candidate_name": "Elena Kapoor",
+      "resume_path": "data/resumes/elena_kapoor.txt",
+      "match_score": 58.4,
+      "matched_skills": [
+        "Python",
+        "Java",
+        "SQL"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] - Built a regression suite of 1200 automated cases, cutting release testing from 5 days to 35 hours\nQA Engineer, Sunbird Telecom | Aug 2018 - Feb 2021\n- Ran load tests to 8k concurrent users and found the connection pool ceiling before launch\n- Set up contract tests between 9 services that catch breaking schema changes at PR time\n- Built a regression suite of 800 automated cases, cutting release testing from 5 days to 45 hours",
+        "[EXPERIENCE] SDET, Northwind Analytics | Jun 2023 - Present\n- Ran load tests to 8k concurrent users and found the connection pool ceiling before launch\n- Set up contract tests between 3 services that catch breaking schema changes at PR time\n- Cut the flaky test rate from 112% to under 2% by fixing waits and test data isolation\nQA Engineer, Northwind Analytics | Mar 2021 - Jul 2023\n- Ran load tests to 12k concurrent users and found the connection pool ceiling before launch\n- Set up contract tests between 4 services that catch breaking schema changes at PR time\n- Built a regression suite of 1200 automated cases, cutting release testing from 5 days to 35 hours"
+      ],
+      "reasoning": "Strongest overlap in experience. Covers 3 of 7 critical skills (Python, Java, SQL). 8 years of experience against the 4+ asked for. Bachelors level education. No evidence of Spring Boot, REST APIs, Microservices. Semantic fit 0.76, keyword fit 0.20.",
+      "missing_skills": [
+        "Spring Boot",
+        "REST APIs",
+        "Microservices",
+        "Docker"
+      ],
+      "years_experience": 8.0,
+      "education_level": "bachelors",
+      "current_title": "SDET",
+      "score_components": {
+        "semantic": 0.764,
+        "keyword": 0.204,
+        "skill_coverage": 0.429,
+        "experience_fit": 0.92
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.685
+        },
+        {
+          "section": "experience",
+          "cosine": 0.67
+        }
+      ],
+      "_resume_id": "elena_kapoor.txt"
+    },
+    {
+      "candidate_name": "Neha Bose",
+      "resume_path": "data/resumes/neha_bose.pdf",
+      "match_score": 58.2,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "REST APIs"
+      ],
+      "relevant_excerpts": [
+        "[SKILLS] Python, Django, FastAPI, PostgreSQL, REST APIs, Celery, SQLAlchemy, RabbitMQ, Terraform",
+        "[EXPERIENCE] Platform Engineer, Trailhead Mobility | Jun 2023 - Present\n- Owned the migration from Django 3 to Django 5 across 14 repositories\n- Led the FastAPI rewrite of the notification service, now sending 3M messages a month\n- Introduced Celery based retry semantics that dropped webhook delivery failures by 22%\nPlatform Engineer, Cygnus Retail | Mar 2019 - Nov 2023\n- Led the FastAPI rewrite of the notification service, now sending 12M messages a month\n- Owned the migration from Django 3 to Django 5 across 9 repositories\n- Wrote the async ingestion layer that handles 8k concurrent websocket clients\nSenior Software Engineer, Nimbus Grid | Aug 2016 - Feb 2019\n- Owned the migration from Django 3 to Django 5 across 14 repositories\n- Wrote the async ingestion layer that handles 12k concurrent websocket clients\n- Led the FastAPI rewrite of the notification service, now sending 5M messages a month",
+        "[SUMMARY] Platform Engineer with 10 years building Python services and the tooling around them. Bias towards\nsmall, well tested services over frameworks."
+      ],
+      "reasoning": "Strongest overlap in skills and experience. Covers 3 of 7 critical skills (Python, SQL, REST APIs). 10 years of experience against the 4+ asked for. Bachelors level education. No evidence of Java, Spring Boot, Microservices. Semantic fit 0.77, keyword fit 0.19.",
+      "missing_skills": [
+        "Java",
+        "Spring Boot",
+        "Microservices",
+        "Docker"
+      ],
+      "years_experience": 10.0,
+      "education_level": "bachelors",
+      "current_title": "Platform Engineer",
+      "score_components": {
+        "semantic": 0.773,
+        "keyword": 0.192,
+        "skill_coverage": 0.429,
+        "experience_fit": 0.88
+      },
+      "matched_sections": [
+        {
+          "section": "skills",
+          "cosine": 0.738
+        },
+        {
+          "section": "experience",
+          "cosine": 0.696
+        },
+        {
+          "section": "summary",
+          "cosine": 0.704
+        }
+      ],
+      "_resume_id": "neha_bose.pdf"
+    },
+    {
+      "candidate_name": "Laura Bhat",
+      "resume_path": "data/resumes/laura_bhat.pdf",
+      "match_score": 53.8,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Senior Data Engineer, Orbital Media | Aug 2023 - Present\n- Own 6 Airflow DAGs feeding the warehouse, holding SLA hit rate above 99.5%\n- Migrated batch ETL to structured streaming, dropping data freshness from 6 hours to 4 minutes\n- Cut Snowflake spend by 27% through clustering keys and warehouse right sizing\nData Engineer, Zeta Payments | Aug 2021 - Feb 2023\n- Migrated batch ETL to structured streaming, dropping data freshness from 6 hours to 4 minutes\n- Built change data capture from 14 Postgres shards into Delta Lake using Debezium\n- Cut Snowflake spend by 12% through clustering keys and warehouse right sizing",
+        "[EXPERIENCE] - Cut Snowflake spend by 12% through clustering keys and warehouse right sizing\nSenior Data Engineer, Northwind Analytics | Jan 2018 - Apr 2021\n- Built change data capture from 14 Postgres shards into Delta Lake using Debezium\n- Standardised 1200 dbt models with tests and exposures, ending the metric duplication problem\n- Migrated batch ETL to structured streaming, dropping data freshness from 6 hours to 4 minutes",
+        "[SKILLS] Python, SQL, Spark, Airflow, dbt, Snowflake, Iceberg, Databricks, Redshift, AWS Glue, Flink"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 2 of 7 critical skills (Python, SQL). 8 years of experience against the 4+ asked for. Masters level education. No evidence of Java, Spring Boot, REST APIs. Semantic fit 0.80, keyword fit 0.08.",
+      "missing_skills": [
+        "Java",
+        "Spring Boot",
+        "REST APIs",
+        "Microservices",
+        "Docker"
+      ],
+      "years_experience": 8.0,
+      "education_level": "masters",
+      "current_title": "Senior Data Engineer",
+      "score_components": {
+        "semantic": 0.796,
+        "keyword": 0.08,
+        "skill_coverage": 0.286,
+        "experience_fit": 0.92
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.708
+        },
+        {
+          "section": "experience",
+          "cosine": 0.697
+        },
+        {
+          "section": "skills",
+          "cosine": 0.681
+        },
+        {
+          "section": "projects",
+          "cosine": 0.671
+        }
+      ],
+      "_resume_id": "laura_bhat.pdf"
+    },
+    {
+      "candidate_name": "Fatima Reddy",
+      "resume_path": "data/resumes/fatima_reddy.pdf",
+      "match_score": 52.2,
+      "matched_skills": [
+        "SQL",
+        "Docker"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Site Reliability Engineer, Sunbird Telecom | Jun 2023 - Present\n- Cut the cloud bill by 27% using spot node pools and right sized resource requests\n- Wrote the Terraform modules every product team now uses to stand up an environment\n- Run 6 EKS clusters across three regions with GitOps delivery through ArgoCD\nDevOps Engineer, Bluepeak Logistics | Mar 2019 - Nov 2023\n- Brought deploy frequency from weekly to 9 times a day with trunk based CI\n- Run 9 EKS clusters across three regions with GitOps delivery through ArgoCD\n- Wrote the Terraform modules every product team now uses to stand up an environment",
+        "[EXPERIENCE] - Wrote the Terraform modules every product team now uses to stand up an environment\nDevOps Engineer, Kalpataru Systems | Jan 2016 - Apr 2019\n- Cut the cloud bill by 31% using spot node pools and right sized resource requests\n- Reduced mean time to recovery from 3 hours to 35 minutes with runbooks and better alerts\n- Brought deploy frequency from weekly to 14 times a day with trunk based CI",
+        "[SKILLS] Kubernetes, Terraform, AWS, Docker, CI/CD, Linux, Istio, GitHub Actions, Helm"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 2 of 7 critical skills (SQL, Docker). 10 years of experience against the 4+ asked for. Bachelors level education. No evidence of Python, Java, Spring Boot. Semantic fit 0.73, keyword fit 0.18.",
+      "missing_skills": [
+        "Python",
+        "Java",
+        "Spring Boot",
+        "REST APIs",
+        "Microservices"
+      ],
+      "years_experience": 10.0,
+      "education_level": "bachelors",
+      "current_title": "Site Reliability Engineer",
+      "score_components": {
+        "semantic": 0.728,
+        "keyword": 0.177,
+        "skill_coverage": 0.286,
+        "experience_fit": 0.88
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.669
+        },
+        {
+          "section": "experience",
+          "cosine": 0.659
+        },
+        {
+          "section": "skills",
+          "cosine": 0.675
+        },
+        {
+          "section": "projects",
+          "cosine": 0.653
+        }
+      ],
+      "_resume_id": "fatima_reddy.pdf"
+    },
+    {
+      "candidate_name": "Vikram Verma",
+      "resume_path": "data/resumes/vikram_verma.pdf",
+      "match_score": 52.2,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Data Scientist, Helios Health | Jan 2024 - Present\n- Wrote the switchback design used for all marketplace supply experiments\n- Found a 12% revenue leak in the checkout funnel through cohort and session level analysis\n- Replaced a rules based fraud filter with a logistic model, dropping false positives by 12%\nSenior Data Scientist, Northwind Analytics | Jun 2022 - Nov 2024\n- Wrote the switchback design used for all marketplace supply experiments\n- Replaced a rules based fraud filter with a logistic model, dropping false positives by 31%\n- Found a 12% revenue leak in the checkout funnel through cohort and session level analysis"
+      ],
+      "reasoning": "Strongest overlap in experience. Covers 2 of 7 critical skills (Python, SQL). 4 years of experience against the 4+ asked for. Masters level education. No evidence of Java, Spring Boot, REST APIs. Semantic fit 0.74, keyword fit 0.08.",
+      "missing_skills": [
+        "Java",
+        "Spring Boot",
+        "REST APIs",
+        "Microservices",
+        "Docker"
+      ],
+      "years_experience": 4.0,
+      "education_level": "masters",
+      "current_title": "Data Scientist",
+      "score_components": {
+        "semantic": 0.744,
+        "keyword": 0.077,
+        "skill_coverage": 0.286,
+        "experience_fit": 1.0
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.672
+        }
+      ],
+      "_resume_id": "vikram_verma.pdf"
+    }
+  ],
+  "filtered_out": [
+    {
+      "candidate_name": "Karthik Kulkarni",
+      "resume_path": "data/resumes/karthik_kulkarni.pdf",
+      "match_score": 89.4,
+      "matched_skills": [
+        "Java",
+        "SQL",
+        "Spring Boot",
+        "REST APIs",
+        "Microservices",
+        "Docker"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Backend Engineer, Vertex Insure | Aug 2023 - Present\n- Raised unit test coverage on the ledger module from 427% to 87%\n- Handled 8k requests per second on the order service by adding Redis read through caching\n- Moved cross service messaging to Kafka with exactly once semantics for settlement events",
+        "[SKILLS] Java, Spring Boot, Microservices, PostgreSQL, Kafka, REST APIs, gRPC, Docker, Maven, Hibernate",
+        "[PROJECTS] - Idempotent refund service that reconciles against the PSP ledger every 15 minutes\n- Event sourced audit trail for regulatory reporting with 45k events per day"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 6 of 7 critical skills (Java, SQL, Spring Boot, REST APIs, Microservices). 3 years, short of the 4+ asked for. Bachelors level education. No evidence of Python. Semantic fit 0.90, keyword fit 1.00.",
+      "missing_skills": [
+        "Python"
+      ],
+      "years_experience": 3.0,
+      "education_level": "bachelors",
+      "current_title": "Backend Engineer",
+      "score_components": {
+        "semantic": 0.9,
+        "keyword": 1.0,
+        "skill_coverage": 0.857,
+        "experience_fit": 0.75
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.775
+        },
+        {
+          "section": "skills",
+          "cosine": 0.783
+        },
+        {
+          "section": "projects",
+          "cosine": 0.687
+        },
+        {
+          "section": "summary",
+          "cosine": 0.692
+        }
+      ],
+      "_resume_id": "karthik_kulkarni.pdf",
+      "filtered_out_because": [
+        "3 years experience, needs 4+"
+      ]
+    },
+    {
+      "candidate_name": "Rahul Desai",
+      "resume_path": "data/resumes/rahul_desai.docx",
+      "match_score": 56.4,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "REST APIs"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Backend Engineer, Zeta Payments | Aug 2024 - Present\n- Wrote the async ingestion layer that handles 12k concurrent websocket clients\n- Owned the migration from Django 3 to Django 5 across 6 repositories\n- Introduced Celery based retry semantics that dropped webhook delivery failures by 31%",
+        "[SKILLS] Python, Django, FastAPI, PostgreSQL, REST APIs, Celery, Terraform, Kubernetes, pytest, RabbitMQ",
+        "[SUMMARY] Backend Engineer with 2 years building Python services and the tooling around them. Bias towards small, well tested services over frameworks."
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 3 of 7 critical skills (Python, SQL, REST APIs). 2 years, short of the 4+ asked for. Bachelors level education. No evidence of Java, Spring Boot, Microservices. Semantic fit 0.81, keyword fit 0.21.",
+      "missing_skills": [
+        "Java",
+        "Spring Boot",
+        "Microservices",
+        "Docker"
+      ],
+      "years_experience": 2.0,
+      "education_level": "bachelors",
+      "current_title": "Backend Engineer",
+      "score_components": {
+        "semantic": 0.811,
+        "keyword": 0.211,
+        "skill_coverage": 0.429,
+        "experience_fit": 0.5
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.719
+        },
+        {
+          "section": "skills",
+          "cosine": 0.74
+        },
+        {
+          "section": "summary",
+          "cosine": 0.745
+        },
+        {
+          "section": "projects",
+          "cosine": 0.676
+        }
+      ],
+      "_resume_id": "rahul_desai.docx",
+      "filtered_out_because": [
+        "2 years experience, needs 4+"
+      ]
+    },
+    {
+      "candidate_name": "Miguel Petrova",
+      "resume_path": "data/resumes/miguel_petrova.txt",
+      "match_score": 49.5,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Data Engineer, Orbital Media | Aug 2023 - Present\n- Built change data capture from 9 Postgres shards into Delta Lake using Debezium\n- Migrated batch ETL to structured streaming, dropping data freshness from 6 hours to 4 minutes\n- Cut Snowflake spend by 27% through clustering keys and warehouse right sizing",
+        "[SKILLS] Python, SQL, Spark, Airflow, dbt, Snowflake, Flink, Iceberg, AWS Glue, Delta Lake",
+        "[PROJECTS] - Lakehouse layout with bronze silver gold zones and Iceberg table maintenance jobs\n- Data quality service running 2M assertions nightly with Slack routing per data owner"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 2 of 7 critical skills (Python, SQL). 3 years, short of the 4+ asked for. Bachelors level education. No evidence of Java, Spring Boot, REST APIs. Semantic fit 0.74, keyword fit 0.09.",
+      "missing_skills": [
+        "Java",
+        "Spring Boot",
+        "REST APIs",
+        "Microservices",
+        "Docker"
+      ],
+      "years_experience": 3.0,
+      "education_level": "bachelors",
+      "current_title": "Data Engineer",
+      "score_components": {
+        "semantic": 0.737,
+        "keyword": 0.086,
+        "skill_coverage": 0.286,
+        "experience_fit": 0.75
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.687
+        },
+        {
+          "section": "skills",
+          "cosine": 0.668
+        },
+        {
+          "section": "projects",
+          "cosine": 0.663
+        }
+      ],
+      "_resume_id": "miguel_petrova.txt",
+      "filtered_out_because": [
+        "3 years experience, needs 4+"
+      ]
+    },
+    {
+      "candidate_name": "Arjun Alvarez",
+      "resume_path": "data/resumes/arjun_alvarez.txt",
+      "match_score": 45.9,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Data Scientist, Kalpataru Systems | Jan 2024 - Present\n- Found a 22% revenue leak in the checkout funnel through cohort and session level analysis\n- Designed and read out 9 experiments per quarter for the growth pod, including two pricing tests\n- Wrote the switchback design used for all marketplace supply experiments"
+      ],
+      "reasoning": "Strongest overlap in experience. Covers 2 of 7 critical skills (Python, SQL). 2 years, short of the 4+ asked for. Bachelors level education. No evidence of Java, Spring Boot, REST APIs. Semantic fit 0.71, keyword fit 0.08.",
+      "missing_skills": [
+        "Java",
+        "Spring Boot",
+        "REST APIs",
+        "Microservices",
+        "Docker"
+      ],
+      "years_experience": 2.0,
+      "education_level": "bachelors",
+      "current_title": "Data Scientist",
+      "score_components": {
+        "semantic": 0.714,
+        "keyword": 0.08,
+        "skill_coverage": 0.286,
+        "experience_fit": 0.5
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.657
+        }
+      ],
+      "_resume_id": "arjun_alvarez.txt",
+      "filtered_out_because": [
+        "2 years experience, needs 4+"
+      ]
+    },
+    {
+      "candidate_name": "Rohan Krishnan",
+      "resume_path": "data/resumes/rohan_krishnan.txt",
+      "match_score": 39.5,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "relevant_excerpts": [
+        "[SUMMARY] Machine Learning Engineer with 3 years building and shipping production machine learning systems. Comfortable owning a model end to end, from feature pipeline to monitoring."
+      ],
+      "reasoning": "Strongest overlap in summary. Covers 2 of 7 critical skills (Python, SQL). 3 years, short of the 4+ asked for. Bachelors level education. No evidence of Java, Spring Boot, REST APIs. Semantic fit 0.52, keyword fit 0.07.",
+      "missing_skills": [
+        "Java",
+        "Spring Boot",
+        "REST APIs",
+        "Microservices",
+        "Docker"
+      ],
+      "years_experience": 3.0,
+      "education_level": "bachelors",
+      "current_title": "Machine Learning Engineer",
+      "score_components": {
+        "semantic": 0.519,
+        "keyword": 0.073,
+        "skill_coverage": 0.286,
+        "experience_fit": 0.75
+      },
+      "matched_sections": [
+        {
+          "section": "summary",
+          "cosine": 0.658
+        }
+      ],
+      "_resume_id": "rohan_krishnan.txt",
+      "filtered_out_because": [
+        "3 years experience, needs 4+"
+      ]
+    },
+    {
+      "candidate_name": "Kabir Tanaka",
+      "resume_path": "data/resumes/kabir_tanaka.docx",
+      "match_score": 38.8,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "relevant_excerpts": [
+        "[PROJECTS] - Resume to role matcher using sentence embeddings and a FAISS index, served behind FastAPI\n- Demand forecasting service for 300k SKUs combining Prophet baselines with a LightGBM residual model",
+        "[SUMMARY] Machine Learning Engineer with 2 years building and shipping production machine learning systems. Comfortable owning a model end to end, from feature pipeline to monitoring."
+      ],
+      "reasoning": "Strongest overlap in projects and summary. Covers 2 of 7 critical skills (Python, SQL). 2 years, short of the 4+ asked for. Masters level education. No evidence of Java, Spring Boot, REST APIs. Semantic fit 0.56, keyword fit 0.07.",
+      "missing_skills": [
+        "Java",
+        "Spring Boot",
+        "REST APIs",
+        "Microservices",
+        "Docker"
+      ],
+      "years_experience": 2.0,
+      "education_level": "masters",
+      "current_title": "Machine Learning Engineer",
+      "score_components": {
+        "semantic": 0.559,
+        "keyword": 0.073,
+        "skill_coverage": 0.286,
+        "experience_fit": 0.5
+      },
+      "matched_sections": [
+        {
+          "section": "projects",
+          "cosine": 0.65
+        },
+        {
+          "section": "summary",
+          "cosine": 0.657
+        }
+      ],
+      "_resume_id": "kabir_tanaka.docx",
+      "filtered_out_because": [
+        "2 years experience, needs 4+"
+      ]
+    },
+    {
+      "candidate_name": "Omar Menon",
+      "resume_path": "data/resumes/omar_menon.pdf",
+      "match_score": 23.2,
+      "matched_skills": [
+        "Python",
+        "Java",
+        "SQL"
+      ],
+      "relevant_excerpts": [],
+      "reasoning": "Covers 3 of 7 critical skills (Python, Java, SQL). 3 years, short of the 4+ asked for. Bachelors level education. No evidence of Spring Boot, REST APIs, Microservices. Semantic fit 0.00, keyword fit 0.25.",
+      "missing_skills": [
+        "Spring Boot",
+        "REST APIs",
+        "Microservices",
+        "Docker"
+      ],
+      "years_experience": 3.0,
+      "education_level": "bachelors",
+      "current_title": "QA Engineer",
+      "score_components": {
+        "semantic": 0.0,
+        "keyword": 0.247,
+        "skill_coverage": 0.429,
+        "experience_fit": 0.75
+      },
+      "matched_sections": [],
+      "_resume_id": "omar_menon.pdf",
+      "filtered_out_because": [
+        "3 years experience, needs 4+"
+      ]
+    },
+    {
+      "candidate_name": "Manish Okonkwo",
+      "resume_path": "data/resumes/manish_okonkwo.pdf",
+      "match_score": 7.5,
+      "matched_skills": [],
+      "relevant_excerpts": [],
+      "reasoning": "3 years, short of the 4+ asked for. Bachelors level education. No evidence of Python, Java, SQL. Semantic fit 0.00, keyword fit 0.00.",
+      "missing_skills": [
+        "Python",
+        "Java",
+        "SQL",
+        "Spring Boot",
+        "REST APIs",
+        "Microservices",
+        "Docker"
+      ],
+      "years_experience": 3.0,
+      "education_level": "bachelors",
+      "current_title": "Frontend Engineer",
+      "score_components": {
+        "semantic": 0.0,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.75
+      },
+      "matched_sections": [],
+      "_resume_id": "manish_okonkwo.pdf",
+      "filtered_out_because": [
+        "3 years experience, needs 4+"
+      ]
+    }
+  ]
+}

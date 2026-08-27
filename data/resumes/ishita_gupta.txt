@@ -1,0 +1,33 @@
+Ishita Gupta
+Senior Backend Engineer | Austin, TX | ishita.gupta@example.com | +91 9832753020
+linkedin.com/in/ishita-gupta
+
+SUMMARY
+Senior Backend Engineer with 12 years on JVM services at scale. Enjoys the unglamorous parts, idempotency, retries and clean service boundaries.
+
+SKILLS
+Java, Spring Boot, Microservices, PostgreSQL, Kafka, REST APIs, Elasticsearch, Redis, Maven, Hibernate
+
+EXPERIENCE
+Senior Backend Engineer, Vertex Insure | Aug 2022 - Present
+- Moved cross service messaging to Kafka with exactly once semantics for settlement events
+- Handled 3k requests per second on the order service by adding Redis read through caching
+- Broke a 3 year old payments monolith into 14 Spring Boot services with a zero downtime cutover
+
+Senior Backend Engineer, Bluepeak Logistics | Aug 2018 - Apr 2022
+- Brought p99 latency on the catalogue API from 600ms down to 35ms
+- Handled 2k requests per second on the order service by adding Redis read through caching
+- Raised unit test coverage on the ledger module from 418% to 87%
+
+Backend Engineer, Kalpataru Systems | Jun 2014 - Jul 2018
+- Handled 2k requests per second on the order service by adding Redis read through caching
+- Moved cross service messaging to Kafka with exactly once semantics for settlement events
+- Brought p99 latency on the catalogue API from 400ms down to 90ms
+
+PROJECTS
+- Event sourced audit trail for regulatory reporting with 2M events per day
+- Idempotent refund service that reconciles against the PSP ledger every 15 minutes
+
+EDUCATION
+M.S. in Software Engineering, NIT Trichy, 2013
+B.Tech in Electronics, NIT Trichy, 2011

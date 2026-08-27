@@ -1,0 +1,25 @@
+Miguel Petrova
+Data Engineer | Bengaluru, India | miguel.petrova@example.com | +91 9798055767
+linkedin.com/in/miguel-petrova
+
+SUMMARY
+Data Engineer with 3 years building batch and streaming pipelines. Treats data contracts and cost as first class concerns.
+
+SKILLS
+Python, SQL, Spark, Airflow, dbt, Snowflake, Flink, Iceberg, AWS Glue, Delta Lake
+
+EXPERIENCE
+Data Engineer, Orbital Media | Aug 2023 - Present
+- Built change data capture from 9 Postgres shards into Delta Lake using Debezium
+- Migrated batch ETL to structured streaming, dropping data freshness from 6 hours to 4 minutes
+- Cut Snowflake spend by 27% through clustering keys and warehouse right sizing
+
+PROJECTS
+- Lakehouse layout with bronze silver gold zones and Iceberg table maintenance jobs
+- Data quality service running 2M assertions nightly with Slack routing per data owner
+
+EDUCATION
+B.Tech in Electronics, VIT Vellore, 2022
+
+CERTIFICATIONS
+- Google Professional Data Engineer

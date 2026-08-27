@@ -1,0 +1,31 @@
+Siddharth Lin
+Backend Engineer | Singapore | siddharth.lin@example.com | +91 9767822054
+linkedin.com/in/siddharth-lin
+
+SUMMARY
+Backend Engineer with 4 years building Python services and the tooling around them. Bias towards small, well tested services over frameworks.
+
+SKILLS
+Python, Django, FastAPI, PostgreSQL, REST APIs, Celery, Redis, GraphQL, SQLAlchemy, gRPC, Kubernetes
+
+EXPERIENCE
+Backend Engineer, Trailhead Mobility | Mar 2024 - Present
+- Owned the migration from Django 3 to Django 5 across 3 repositories
+- Wrote the async ingestion layer that handles 3k concurrent websocket clients
+- Killed 9 N+1 query hotspots found through pg_stat_statements, halving median response time
+
+Senior Software Engineer, Zeta Payments | Aug 2022 - Feb 2024
+- Introduced Celery based retry semantics that dropped webhook delivery failures by 27%
+- Killed 3 N+1 query hotspots found through pg_stat_statements, halving median response time
+- Owned the migration from Django 3 to Django 5 across 14 repositories
+
+PROJECTS
+- Internal feature flag service with a Postgres backed audit log and a small React console
+- Document extraction API over invoices using pdfplumber with a rules first, model second fallback
+
+EDUCATION
+MCA, IIT Kanpur, 2021
+B.E. in Information Technology, University of Waterloo, 2019
+
+CERTIFICATIONS
+- Certified Kubernetes Administrator
