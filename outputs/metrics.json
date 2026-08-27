@@ -1,0 +1,504 @@
+{
+  "k": 10,
+  "filters_applied": false,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "index": {
+    "resumes": 33,
+    "chunks": 194,
+    "build_timings_seconds": {
+      "parse_seconds": 0.767,
+      "model_load_seconds": 14.938,
+      "embed_seconds": 0.431,
+      "store_seconds": 0.189,
+      "total_seconds": 17.302
+    }
+  },
+  "per_mode": {
+    "hybrid": {
+      "per_job": {
+        "jd_ml_platform": {
+          "ranked": [
+            "aarav_sharma.pdf",
+            "priya_rao.docx",
+            "meera_novak.pdf",
+            "kabir_tanaka.docx",
+            "rohan_krishnan.txt",
+            "sneha_singh.docx",
+            "laura_bhat.pdf",
+            "ananya_mehta.txt",
+            "chen_wei.docx",
+            "tanvi_fischer.docx"
+          ],
+          "latency_ms": 278.9,
+          "precision_at_5": 1.0,
+          "precision_at_r": 0.778,
+          "precision_at_k": 0.7,
+          "recall_at_k": 0.778,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.851,
+          "top_score": 97.4,
+          "title": "Senior Machine Learning Engineer",
+          "relevant_pool": 9
+        },
+        "jd_backend_payments": {
+          "ranked": [
+            "divya_farouk.pdf",
+            "nikhil_nair.docx",
+            "ishita_gupta.txt",
+            "karthik_kulkarni.pdf",
+            "tanvi_fischer.docx",
+            "neha_bose.pdf",
+            "elena_kapoor.txt",
+            "siddharth_lin.txt",
+            "laura_bhat.pdf",
+            "rahul_desai.docx"
+          ],
+          "latency_ms": 25.3,
+          "precision_at_5": 1.0,
+          "precision_at_r": 0.875,
+          "precision_at_k": 0.8,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.989,
+          "top_score": 88.9,
+          "title": "Backend Engineer, Payments Platform",
+          "relevant_pool": 8
+        },
+        "jd_frontend_growth": {
+          "ranked": [
+            "pooja_iyer.docx",
+            "aditi_okafor.txt",
+            "daniel_chatterjee.txt",
+            "manish_okonkwo.pdf",
+            "tanvi_fischer.docx",
+            "laura_bhat.pdf",
+            "siddharth_lin.txt",
+            "grace_shah.docx",
+            "divya_farouk.pdf",
+            "neha_bose.pdf"
+          ],
+          "latency_ms": 31.7,
+          "precision_at_5": 0.8,
+          "precision_at_r": 1.0,
+          "precision_at_k": 0.4,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "top_score": 88.8,
+          "title": "Senior Frontend Engineer, Growth",
+          "relevant_pool": 4
+        },
+        "jd_data_platform": {
+          "ranked": [
+            "laura_bhat.pdf",
+            "chen_wei.docx",
+            "miguel_petrova.txt",
+            "aarav_sharma.pdf",
+            "ananya_mehta.txt",
+            "priya_rao.docx",
+            "sneha_singh.docx",
+            "meera_novak.pdf",
+            "kabir_tanaka.docx",
+            "arjun_alvarez.txt"
+          ],
+          "latency_ms": 28.9,
+          "precision_at_5": 0.6,
+          "precision_at_r": 0.429,
+          "precision_at_k": 0.3,
+          "recall_at_k": 0.429,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.586,
+          "top_score": 94.4,
+          "title": "Senior Data Engineer",
+          "relevant_pool": 7
+        },
+        "jd_sre_platform": {
+          "ranked": [
+            "jonas_joshi.docx",
+            "fatima_reddy.pdf",
+            "aisha_pillai.txt",
+            "elena_kapoor.txt",
+            "neha_bose.pdf",
+            "chen_wei.docx",
+            "rahul_desai.docx",
+            "priya_rao.docx",
+            "laura_bhat.pdf",
+            "aarav_sharma.pdf"
+          ],
+          "latency_ms": 29.0,
+          "precision_at_5": 0.6,
+          "precision_at_r": 1.0,
+          "precision_at_k": 0.3,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "top_score": 90.6,
+          "title": "Site Reliability Engineer",
+          "relevant_pool": 3
+        },
+        "jd_mobile_android": {
+          "ranked": [
+            "marcus_haddad.pdf",
+            "yuki_adeyemi.docx",
+            "divya_farouk.pdf",
+            "ishita_gupta.txt",
+            "neha_bose.pdf",
+            "nikhil_nair.docx",
+            "siddharth_lin.txt",
+            "tanvi_fischer.docx",
+            "rahul_desai.docx",
+            "karthik_kulkarni.pdf"
+          ],
+          "latency_ms": 35.2,
+          "precision_at_5": 0.4,
+          "precision_at_r": 1.0,
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "top_score": 93.1,
+          "title": "Senior Android Engineer",
+          "relevant_pool": 2
+        }
+      },
+      "macro": {
+        "precision_at_5": 0.733,
+        "precision_at_r": 0.847,
+        "precision_at_k": 0.45,
+        "recall_at_k": 0.868,
+        "mrr": 1.0,
+        "ndcg_at_k": 0.904
+      },
+      "latency_ms": {
+        "mean": 44.2,
+        "p50": 30.8,
+        "p95": 40.3,
+        "samples": 18
+      }
+    },
+    "semantic": {
+      "per_job": {
+        "jd_ml_platform": {
+          "ranked": [
+            "aarav_sharma.pdf",
+            "priya_rao.docx",
+            "sneha_singh.docx",
+            "aditi_okafor.txt",
+            "meera_novak.pdf",
+            "kabir_tanaka.docx",
+            "ravi_bello.txt",
+            "laura_bhat.pdf",
+            "rohan_krishnan.txt",
+            "rahul_desai.docx"
+          ],
+          "latency_ms": 31.9,
+          "precision_at_5": 0.8,
+          "precision_at_r": 0.667,
+          "precision_at_k": 0.6,
+          "recall_at_k": 0.667,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.746,
+          "top_score": 94.1,
+          "title": "Senior Machine Learning Engineer",
+          "relevant_pool": 9
+        },
+        "jd_backend_payments": {
+          "ranked": [
+            "divya_farouk.pdf",
+            "ishita_gupta.txt",
+            "nikhil_nair.docx",
+            "karthik_kulkarni.pdf",
+            "siddharth_lin.txt",
+            "rahul_desai.docx",
+            "tanvi_fischer.docx",
+            "laura_bhat.pdf",
+            "jonas_joshi.docx",
+            "neha_bose.pdf"
+          ],
+          "latency_ms": 33.4,
+          "precision_at_5": 1.0,
+          "precision_at_r": 0.875,
+          "precision_at_k": 0.8,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.993,
+          "top_score": 100.0,
+          "title": "Backend Engineer, Payments Platform",
+          "relevant_pool": 8
+        },
+        "jd_frontend_growth": {
+          "ranked": [
+            "daniel_chatterjee.txt",
+            "aditi_okafor.txt",
+            "pooja_iyer.docx",
+            "manish_okonkwo.pdf",
+            "laura_bhat.pdf",
+            "siddharth_lin.txt",
+            "ananya_mehta.txt",
+            "grace_shah.docx",
+            "divya_farouk.pdf",
+            "neha_bose.pdf"
+          ],
+          "latency_ms": 30.5,
+          "precision_at_5": 0.8,
+          "precision_at_r": 1.0,
+          "precision_at_k": 0.4,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "top_score": 88.3,
+          "title": "Senior Frontend Engineer, Growth",
+          "relevant_pool": 4
+        },
+        "jd_data_platform": {
+          "ranked": [
+            "laura_bhat.pdf",
+            "chen_wei.docx",
+            "miguel_petrova.txt",
+            "sneha_singh.docx",
+            "nikhil_nair.docx",
+            "ishita_gupta.txt",
+            "priya_rao.docx",
+            "divya_farouk.pdf",
+            "ananya_mehta.txt",
+            "elena_kapoor.txt"
+          ],
+          "latency_ms": 25.9,
+          "precision_at_5": 0.6,
+          "precision_at_r": 0.429,
+          "precision_at_k": 0.3,
+          "recall_at_k": 0.429,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.586,
+          "top_score": 100.0,
+          "title": "Senior Data Engineer",
+          "relevant_pool": 7
+        },
+        "jd_sre_platform": {
+          "ranked": [
+            "fatima_reddy.pdf",
+            "jonas_joshi.docx",
+            "aisha_pillai.txt",
+            "grace_shah.docx",
+            "sneha_singh.docx",
+            "marcus_haddad.pdf",
+            "daniel_chatterjee.txt",
+            "ishita_gupta.txt",
+            "priya_rao.docx",
+            "elena_kapoor.txt"
+          ],
+          "latency_ms": 33.7,
+          "precision_at_5": 0.6,
+          "precision_at_r": 1.0,
+          "precision_at_k": 0.3,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "top_score": 96.7,
+          "title": "Site Reliability Engineer",
+          "relevant_pool": 3
+        },
+        "jd_mobile_android": {
+          "ranked": [
+            "marcus_haddad.pdf",
+            "yuki_adeyemi.docx",
+            "daniel_chatterjee.txt",
+            "grace_shah.docx",
+            "elena_kapoor.txt",
+            "miguel_petrova.txt",
+            "laura_bhat.pdf",
+            "divya_farouk.pdf",
+            "ishita_gupta.txt",
+            "siddharth_lin.txt"
+          ],
+          "latency_ms": 25.8,
+          "precision_at_5": 0.4,
+          "precision_at_r": 1.0,
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "top_score": 87.5,
+          "title": "Senior Android Engineer",
+          "relevant_pool": 2
+        }
+      },
+      "macro": {
+        "precision_at_5": 0.7,
+        "precision_at_r": 0.829,
+        "precision_at_k": 0.433,
+        "recall_at_k": 0.849,
+        "mrr": 1.0,
+        "ndcg_at_k": 0.887
+      },
+      "latency_ms": {
+        "mean": 29.4,
+        "p50": 28.0,
+        "p95": 35.1,
+        "samples": 18
+      }
+    },
+    "keyword": {
+      "per_job": {
+        "jd_ml_platform": {
+          "ranked": [
+            "aarav_sharma.pdf",
+            "priya_rao.docx",
+            "kabir_tanaka.docx",
+            "meera_novak.pdf",
+            "rohan_krishnan.txt",
+            "laura_bhat.pdf",
+            "ananya_mehta.txt",
+            "chen_wei.docx",
+            "sneha_singh.docx",
+            "miguel_petrova.txt"
+          ],
+          "latency_ms": 26.6,
+          "precision_at_5": 1.0,
+          "precision_at_r": 0.778,
+          "precision_at_k": 0.7,
+          "recall_at_k": 0.778,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.842,
+          "top_score": 100.0,
+          "title": "Senior Machine Learning Engineer",
+          "relevant_pool": 9
+        },
+        "jd_backend_payments": {
+          "ranked": [
+            "karthik_kulkarni.pdf",
+            "nikhil_nair.docx",
+            "divya_farouk.pdf",
+            "ishita_gupta.txt",
+            "omar_menon.pdf",
+            "rahul_desai.docx",
+            "elena_kapoor.txt",
+            "siddharth_lin.txt",
+            "tanvi_fischer.docx",
+            "neha_bose.pdf"
+          ],
+          "latency_ms": 24.4,
+          "precision_at_5": 0.8,
+          "precision_at_r": 0.75,
+          "precision_at_k": 0.8,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.967,
+          "top_score": 100.0,
+          "title": "Backend Engineer, Payments Platform",
+          "relevant_pool": 8
+        },
+        "jd_frontend_growth": {
+          "ranked": [
+            "manish_okonkwo.pdf",
+            "aditi_okafor.txt",
+            "daniel_chatterjee.txt",
+            "pooja_iyer.docx",
+            "rahul_desai.docx",
+            "siddharth_lin.txt",
+            "tanvi_fischer.docx",
+            "aarav_sharma.pdf",
+            "aisha_pillai.txt",
+            "ananya_mehta.txt"
+          ],
+          "latency_ms": 36.4,
+          "precision_at_5": 0.8,
+          "precision_at_r": 1.0,
+          "precision_at_k": 0.4,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "top_score": 100.0,
+          "title": "Senior Frontend Engineer, Growth",
+          "relevant_pool": 4
+        },
+        "jd_data_platform": {
+          "ranked": [
+            "laura_bhat.pdf",
+            "chen_wei.docx",
+            "miguel_petrova.txt",
+            "priya_rao.docx",
+            "aarav_sharma.pdf",
+            "ananya_mehta.txt",
+            "arjun_alvarez.txt",
+            "kabir_tanaka.docx",
+            "meera_novak.pdf",
+            "rohan_krishnan.txt"
+          ],
+          "latency_ms": 20.8,
+          "precision_at_5": 0.6,
+          "precision_at_r": 0.429,
+          "precision_at_k": 0.3,
+          "recall_at_k": 0.429,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.586,
+          "top_score": 100.0,
+          "title": "Senior Data Engineer",
+          "relevant_pool": 7
+        },
+        "jd_sre_platform": {
+          "ranked": [
+            "jonas_joshi.docx",
+            "fatima_reddy.pdf",
+            "aisha_pillai.txt",
+            "rahul_desai.docx",
+            "siddharth_lin.txt",
+            "chen_wei.docx",
+            "neha_bose.pdf",
+            "elena_kapoor.txt",
+            "meera_novak.pdf",
+            "miguel_petrova.txt"
+          ],
+          "latency_ms": 23.1,
+          "precision_at_5": 0.6,
+          "precision_at_r": 1.0,
+          "precision_at_k": 0.3,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "top_score": 100.0,
+          "title": "Site Reliability Engineer",
+          "relevant_pool": 3
+        },
+        "jd_mobile_android": {
+          "ranked": [
+            "marcus_haddad.pdf",
+            "yuki_adeyemi.docx",
+            "karthik_kulkarni.pdf",
+            "rahul_desai.docx",
+            "ishita_gupta.txt",
+            "neha_bose.pdf",
+            "siddharth_lin.txt",
+            "tanvi_fischer.docx",
+            "divya_farouk.pdf",
+            "nikhil_nair.docx"
+          ],
+          "latency_ms": 22.2,
+          "precision_at_5": 0.4,
+          "precision_at_r": 1.0,
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "top_score": 100.0,
+          "title": "Senior Android Engineer",
+          "relevant_pool": 2
+        }
+      },
+      "macro": {
+        "precision_at_5": 0.7,
+        "precision_at_r": 0.826,
+        "precision_at_k": 0.45,
+        "recall_at_k": 0.868,
+        "mrr": 1.0,
+        "ndcg_at_k": 0.899
+      },
+      "latency_ms": {
+        "mean": 25.3,
+        "p50": 23.0,
+        "p95": 36.4,
+        "samples": 18
+      }
+    }
+  }
+}

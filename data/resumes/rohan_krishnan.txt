@@ -1,0 +1,25 @@
+Rohan Krishnan
+Machine Learning Engineer | Toronto, Canada | rohan.krishnan@example.com | +91 9236370050
+linkedin.com/in/rohan-krishnan
+
+SUMMARY
+Machine Learning Engineer with 3 years building and shipping production machine learning systems. Comfortable owning a model end to end, from feature pipeline to monitoring.
+
+SKILLS
+Python, PyTorch, scikit-learn, Machine Learning, MLflow, SQL, Ray, Feature Store, AWS SageMaker, Airflow, Weights and Biases
+
+EXPERIENCE
+Machine Learning Engineer, Sunbird Telecom | Jan 2023 - Present
+- Shipped a gradient boosted ranker for search relevance, improving NDCG at 10 by 18%
+- Set up drift monitoring with population stability index alerts routed to PagerDuty
+- Owned the churn propensity model that scores 2M customers nightly, lifting campaign conversion by 12%
+
+PROJECTS
+- Image dedup pipeline over 40TB of catalogue photos using perceptual hashing and a Siamese network
+- Resume to role matcher using sentence embeddings and a FAISS index, served behind FastAPI
+
+EDUCATION
+B.Sc in Mathematics and Computing, IIT Kanpur, 2022
+
+CERTIFICATIONS
+- Google Professional Data Engineer

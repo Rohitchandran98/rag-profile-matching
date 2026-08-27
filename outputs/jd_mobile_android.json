@@ -1,0 +1,740 @@
+{
+  "job_description": "Senior Android Engineer\nTrailhead Mobility | Bengaluru, India\n\nOur Android app is how riders and drivers actually use the product. It has to be fast on\ncheap phones and flaky networks.\n\nWhat you will do\n- Build features in Kotlin and Jetpack Compose\n- Drive down cold start time, crash rate and app size\n- Own the release train, staged rollouts and regression suites\n- Work with the backend team on API design for low bandwidth conditions\n\nMust have\n- 4+ years of native Android development with Kotlin\n- Jetpack Compose in production\n- Strong grasp of Android lifecycle, memory and performance profiling\n- REST API integration and offline first patterns\n\nNice to have\n- Kotlin Multiplatform\n- Firebase, Room, Coroutines\n- iOS or Flutter exposure",
+  "job_title": "Senior Android Engineer",
+  "retrieval": {
+    "mode": "hybrid",
+    "top_k": 10,
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "critical_skills": [
+      "Kotlin",
+      "REST APIs",
+      "Android"
+    ],
+    "min_years": 4,
+    "candidates_considered": 33,
+    "candidates_filtered_out": 8,
+    "latency_ms": 201.3
+  },
+  "top_matches": [
+    {
+      "candidate_name": "Marcus Haddad",
+      "resume_path": "data/resumes/marcus_haddad.pdf",
+      "match_score": 93.8,
+      "matched_skills": [
+        "Kotlin",
+        "REST APIs",
+        "Android"
+      ],
+      "relevant_excerpts": [
+        "[SKILLS] Kotlin, Android, Jetpack Compose, Coroutines, REST APIs, Room, Swift, Kotlin Multiplatform, Firebase",
+        "[EXPERIENCE] Mobile Engineer, Nimbus Grid | Aug 2022 - Present\n- Cut app size by 12% using dynamic feature modules\n- Shipped the Compose rewrite of the home tab to 8M monthly active users\n- Dropped crash affected sessions by 31% through a stricter lifecycle audit\nMobile Engineer, Trailhead Mobility | Mar 2019 - Nov 2022\n- Cut app size by 31% using dynamic feature modules\n- Shipped the Compose rewrite of the home tab to 3M monthly active users\n- Dropped crash affected sessions by 40% through a stricter lifecycle audit",
+        "[PROJECTS] - Offline wallet with encrypted Room storage and background sync on connectivity change\n- Shared Kotlin Multiplatform networking layer used by both Android and iOS apps"
+      ],
+      "reasoning": "Strongest overlap in skills and experience. Covers 3 of 3 critical skills (Kotlin, REST APIs, Android). 7 years of experience against the 4+ asked for. Bachelors level education. Semantic fit 0.88, keyword fit 1.00.",
+      "missing_skills": [],
+      "years_experience": 7.0,
+      "education_level": "bachelors",
+      "current_title": "Mobile Engineer",
+      "score_components": {
+        "semantic": 0.875,
+        "keyword": 1.0,
+        "skill_coverage": 1.0,
+        "experience_fit": 0.94
+      },
+      "matched_sections": [
+        {
+          "section": "skills",
+          "cosine": 0.794
+        },
+        {
+          "section": "experience",
+          "cosine": 0.738
+        },
+        {
+          "section": "projects",
+          "cosine": 0.718
+        },
+        {
+          "section": "summary",
+          "cosine": 0.649
+        }
+      ],
+      "_resume_id": "marcus_haddad.pdf"
+    },
+    {
+      "candidate_name": "Yuki Adeyemi",
+      "resume_path": "data/resumes/yuki_adeyemi.docx",
+      "match_score": 93.3,
+      "matched_skills": [
+        "Kotlin",
+        "REST APIs",
+        "Android"
+      ],
+      "relevant_excerpts": [
+        "[SKILLS] Kotlin, Android, Jetpack Compose, Coroutines, REST APIs, Room, CI/CD, Firebase, Kotlin Multiplatform, Swift",
+        "[EXPERIENCE] Android Engineer, Helios Health | Aug 2024 - Present\n- Shipped the Compose rewrite of the home tab to 2M monthly active users\n- Cut app size by 22% using dynamic feature modules\n- Set up the release train with staged rollouts and automated regression suites\nAndroid Engineer, Finlark | Jun 2022 - Feb 2024\n- Brought cold start from 2.2s to 1.4s by deferring non critical initialisation\n- Dropped crash affected sessions by 12% through a stricter lifecycle audit\n- Shipped the Compose rewrite of the home tab to 8M monthly active users",
+        "[PROJECTS] - Offline wallet with encrypted Room storage and background sync on connectivity change\n- Shared Kotlin Multiplatform networking layer used by both Android and iOS apps"
+      ],
+      "reasoning": "Strongest overlap in skills and experience. Covers 3 of 3 critical skills (Kotlin, REST APIs, Android). 4 years of experience against the 4+ asked for. Bachelors level education. Semantic fit 0.86, keyword fit 0.98.",
+      "missing_skills": [],
+      "years_experience": 4.0,
+      "education_level": "bachelors",
+      "current_title": "Android Engineer",
+      "score_components": {
+        "semantic": 0.863,
+        "keyword": 0.976,
+        "skill_coverage": 1.0,
+        "experience_fit": 1.0
+      },
+      "matched_sections": [
+        {
+          "section": "skills",
+          "cosine": 0.785
+        },
+        {
+          "section": "experience",
+          "cosine": 0.736
+        },
+        {
+          "section": "projects",
+          "cosine": 0.718
+        },
+        {
+          "section": "summary",
+          "cosine": 0.695
+        }
+      ],
+      "_resume_id": "yuki_adeyemi.docx"
+    },
+    {
+      "candidate_name": "Siddharth Lin",
+      "resume_path": "data/resumes/siddharth_lin.txt",
+      "match_score": 52.2,
+      "matched_skills": [
+        "REST APIs"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Backend Engineer, Trailhead Mobility | Mar 2024 - Present\n- Owned the migration from Django 3 to Django 5 across 3 repositories\n- Wrote the async ingestion layer that handles 3k concurrent websocket clients\n- Killed 9 N+1 query hotspots found through pg_stat_statements, halving median response time\nSenior Software Engineer, Zeta Payments | Aug 2022 - Feb 2024\n- Introduced Celery based retry semantics that dropped webhook delivery failures by 27%\n- Killed 3 N+1 query hotspots found through pg_stat_statements, halving median response time\n- Owned the migration from Django 3 to Django 5 across 14 repositories",
+        "[SKILLS] Python, Django, FastAPI, PostgreSQL, REST APIs, Celery, Redis, GraphQL, SQLAlchemy, gRPC, Kubernetes",
+        "[SUMMARY] Backend Engineer with 4 years building Python services and the tooling around them. Bias towards small, well tested services over frameworks."
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 1 of 3 critical skills (REST APIs). 4 years of experience against the 4+ asked for. Masters level education. No evidence of Kotlin, Android. Semantic fit 0.71, keyword fit 0.10.",
+      "missing_skills": [
+        "Kotlin",
+        "Android"
+      ],
+      "years_experience": 4.0,
+      "education_level": "masters",
+      "current_title": "Backend Engineer",
+      "score_components": {
+        "semantic": 0.708,
+        "keyword": 0.099,
+        "skill_coverage": 0.333,
+        "experience_fit": 1.0
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.684
+        },
+        {
+          "section": "skills",
+          "cosine": 0.627
+        },
+        {
+          "section": "summary",
+          "cosine": 0.647
+        },
+        {
+          "section": "projects",
+          "cosine": 0.594
+        }
+      ],
+      "_resume_id": "siddharth_lin.txt"
+    },
+    {
+      "candidate_name": "Divya Farouk",
+      "resume_path": "data/resumes/divya_farouk.pdf",
+      "match_score": 51.6,
+      "matched_skills": [
+        "REST APIs"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Senior Backend Engineer, Helios Health | Mar 2023 - Present\n- Moved cross service messaging to Kafka with exactly once semantics for settlement events\n- Broke a 3 year old payments monolith into 4 Spring Boot services with a zero downtime cutover\n- Brought p99 latency on the catalogue API from 200ms down to 35ms\nSenior Backend Engineer, Finlark | Jun 2020 - Apr 2023\n- Moved cross service messaging to Kafka with exactly once semantics for settlement events\n- Raised unit test coverage on the ledger module from 422% to 87%\n- Handled 8k requests per second on the order service by adding Redis read through caching",
+        "[EXPERIENCE] - Handled 8k requests per second on the order service by adding Redis read through caching\nSoftware Engineer II, Cygnus Retail | Jun 2017 - Jul 2020\n- Brought p99 latency on the catalogue API from 600ms down to 35ms\n- Broke a 5 year old payments monolith into 4 Spring Boot services with a zero downtime cutover\n- Handled 5k requests per second on the order service by adding Redis read through caching",
+        "[SKILLS] Java, Spring Boot, Microservices, PostgreSQL, Kafka, REST APIs, Redis, Cassandra, Hibernate"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 1 of 3 critical skills (REST APIs). 9 years of experience against the 4+ asked for. Bachelors level education. No evidence of Kotlin, Android. Semantic fit 0.72, keyword fit 0.10.",
+      "missing_skills": [
+        "Kotlin",
+        "Android"
+      ],
+      "years_experience": 9.0,
+      "education_level": "bachelors",
+      "current_title": "Senior Backend Engineer",
+      "score_components": {
+        "semantic": 0.718,
+        "keyword": 0.096,
+        "skill_coverage": 0.333,
+        "experience_fit": 0.9
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.673
+        },
+        {
+          "section": "experience",
+          "cosine": 0.635
+        },
+        {
+          "section": "skills",
+          "cosine": 0.639
+        }
+      ],
+      "_resume_id": "divya_farouk.pdf"
+    },
+    {
+      "candidate_name": "Nikhil Nair",
+      "resume_path": "data/resumes/nikhil_nair.docx",
+      "match_score": 51.2,
+      "matched_skills": [
+        "REST APIs"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Backend Engineer, Sunbird Telecom | Aug 2024 - Present\n- Handled 12k requests per second on the order service by adding Redis read through caching\n- Broke a 5 year old payments monolith into 3 Spring Boot services with a zero downtime cutover\n- Moved cross service messaging to Kafka with exactly once semantics for settlement events\nSoftware Engineer II, Northwind Analytics | Jan 2021 - Feb 2024\n- Raised unit test coverage on the ledger module from 431% to 87%\n- Broke a 3 year old payments monolith into 4 Spring Boot services with a zero downtime cutover\n- Moved cross service messaging to Kafka with exactly once semantics for settlement events",
+        "[SKILLS] Java, Spring Boot, Microservices, PostgreSQL, Kafka, REST APIs, Docker, Kubernetes, Hibernate, RabbitMQ, Maven",
+        "[SUMMARY] Backend Engineer with 5 years on JVM services at scale. Enjoys the unglamorous parts, idempotency, retries and clean service boundaries."
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 1 of 3 critical skills (REST APIs). 5 years of experience against the 4+ asked for. Bachelors level education. No evidence of Kotlin, Android. Semantic fit 0.69, keyword fit 0.10.",
+      "missing_skills": [
+        "Kotlin",
+        "Android"
+      ],
+      "years_experience": 5.0,
+      "education_level": "bachelors",
+      "current_title": "Backend Engineer",
+      "score_components": {
+        "semantic": 0.693,
+        "keyword": 0.096,
+        "skill_coverage": 0.333,
+        "experience_fit": 0.98
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.673
+        },
+        {
+          "section": "skills",
+          "cosine": 0.653
+        },
+        {
+          "section": "summary",
+          "cosine": 0.62
+        }
+      ],
+      "_resume_id": "nikhil_nair.docx"
+    },
+    {
+      "candidate_name": "Ishita Gupta",
+      "resume_path": "data/resumes/ishita_gupta.txt",
+      "match_score": 51.0,
+      "matched_skills": [
+        "REST APIs"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] - Raised unit test coverage on the ledger module from 418% to 87%\nBackend Engineer, Kalpataru Systems | Jun 2014 - Jul 2018\n- Handled 2k requests per second on the order service by adding Redis read through caching\n- Moved cross service messaging to Kafka with exactly once semantics for settlement events\n- Brought p99 latency on the catalogue API from 400ms down to 90ms",
+        "[EXPERIENCE] Senior Backend Engineer, Vertex Insure | Aug 2022 - Present\n- Moved cross service messaging to Kafka with exactly once semantics for settlement events\n- Handled 3k requests per second on the order service by adding Redis read through caching\n- Broke a 3 year old payments monolith into 14 Spring Boot services with a zero downtime cutover\nSenior Backend Engineer, Bluepeak Logistics | Aug 2018 - Apr 2022\n- Brought p99 latency on the catalogue API from 600ms down to 35ms\n- Handled 2k requests per second on the order service by adding Redis read through caching\n- Raised unit test coverage on the ledger module from 418% to 87%",
+        "[SKILLS] Java, Spring Boot, Microservices, PostgreSQL, Kafka, REST APIs, Elasticsearch, Redis, Maven, Hibernate"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 1 of 3 critical skills (REST APIs). 12 years of experience against the 4+ asked for. Masters level education. No evidence of Kotlin, Android. Semantic fit 0.72, keyword fit 0.10.",
+      "missing_skills": [
+        "Kotlin",
+        "Android"
+      ],
+      "years_experience": 12.0,
+      "education_level": "masters",
+      "current_title": "Senior Backend Engineer",
+      "score_components": {
+        "semantic": 0.716,
+        "keyword": 0.104,
+        "skill_coverage": 0.333,
+        "experience_fit": 0.84
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.665
+        },
+        {
+          "section": "experience",
+          "cosine": 0.664
+        },
+        {
+          "section": "skills",
+          "cosine": 0.643
+        }
+      ],
+      "_resume_id": "ishita_gupta.txt"
+    },
+    {
+      "candidate_name": "Neha Bose",
+      "resume_path": "data/resumes/neha_bose.pdf",
+      "match_score": 49.2,
+      "matched_skills": [
+        "REST APIs"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Platform Engineer, Trailhead Mobility | Jun 2023 - Present\n- Owned the migration from Django 3 to Django 5 across 14 repositories\n- Led the FastAPI rewrite of the notification service, now sending 3M messages a month\n- Introduced Celery based retry semantics that dropped webhook delivery failures by 22%\nPlatform Engineer, Cygnus Retail | Mar 2019 - Nov 2023\n- Led the FastAPI rewrite of the notification service, now sending 12M messages a month\n- Owned the migration from Django 3 to Django 5 across 9 repositories\n- Wrote the async ingestion layer that handles 8k concurrent websocket clients\nSenior Software Engineer, Nimbus Grid | Aug 2016 - Feb 2019\n- Owned the migration from Django 3 to Django 5 across 14 repositories\n- Wrote the async ingestion layer that handles 12k concurrent websocket clients\n- Led the FastAPI rewrite of the notification service, now sending 5M messages a month",
+        "[SKILLS] Python, Django, FastAPI, PostgreSQL, REST APIs, Celery, SQLAlchemy, RabbitMQ, Terraform",
+        "[SUMMARY] Platform Engineer with 10 years building Python services and the tooling around them. Bias towards\nsmall, well tested services over frameworks."
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 1 of 3 critical skills (REST APIs). 10 years of experience against the 4+ asked for. Bachelors level education. No evidence of Kotlin, Android. Semantic fit 0.67, keyword fit 0.10.",
+      "missing_skills": [
+        "Kotlin",
+        "Android"
+      ],
+      "years_experience": 10.0,
+      "education_level": "bachelors",
+      "current_title": "Platform Engineer",
+      "score_components": {
+        "semantic": 0.668,
+        "keyword": 0.101,
+        "skill_coverage": 0.333,
+        "experience_fit": 0.88
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.665
+        },
+        {
+          "section": "skills",
+          "cosine": 0.59
+        },
+        {
+          "section": "summary",
+          "cosine": 0.632
+        },
+        {
+          "section": "projects",
+          "cosine": 0.586
+        }
+      ],
+      "_resume_id": "neha_bose.pdf"
+    },
+    {
+      "candidate_name": "Tanvi Fischer",
+      "resume_path": "data/resumes/tanvi_fischer.docx",
+      "match_score": 47.7,
+      "matched_skills": [
+        "REST APIs"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Platform Engineer, Zeta Payments | Jun 2022 - Present\n- Introduced Celery based retry semantics that dropped webhook delivery failures by 40%\n- Led the FastAPI rewrite of the notification service, now sending 3M messages a month\n- Owned the migration from Django 3 to Django 5 across 9 repositories\nBackend Engineer, Bluepeak Logistics | Jun 2019 - Jul 2022\n- Owned the migration from Django 3 to Django 5 across 9 repositories\n- Killed 9 N+1 query hotspots found through pg_stat_statements, halving median response time\n- Led the FastAPI rewrite of the notification service, now sending 5M messages a month",
+        "[PROJECTS] - Internal feature flag service with a Postgres backed audit log and a small React console\n- Job scheduler with cron expressions, backpressure and dead letter handling",
+        "[SUMMARY] Platform Engineer with 7 years building Python services and the tooling around them. Bias towards small, well tested services over frameworks."
+      ],
+      "reasoning": "Strongest overlap in experience and projects. Covers 1 of 3 critical skills (REST APIs). 7 years of experience against the 4+ asked for. Bachelors level education. No evidence of Kotlin, Android. Semantic fit 0.62, keyword fit 0.10.",
+      "missing_skills": [
+        "Kotlin",
+        "Android"
+      ],
+      "years_experience": 7.0,
+      "education_level": "bachelors",
+      "current_title": "Platform Engineer",
+      "score_components": {
+        "semantic": 0.622,
+        "keyword": 0.099,
+        "skill_coverage": 0.333,
+        "experience_fit": 0.94
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.635
+        },
+        {
+          "section": "projects",
+          "cosine": 0.606
+        },
+        {
+          "section": "summary",
+          "cosine": 0.64
+        }
+      ],
+      "_resume_id": "tanvi_fischer.docx"
+    },
+    {
+      "candidate_name": "Daniel Chatterjee",
+      "resume_path": "data/resumes/daniel_chatterjee.txt",
+      "match_score": 44.5,
+      "matched_skills": [],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Frontend Engineer, Orbital Media | Jun 2024 - Present\n- Took the booking funnel to WCAG 2.1 AA and wired axe checks into CI\n- Cut the main bundle by 31% with route level code splitting and dependency pruning\n- Set up the design system in Storybook, now used by 9 product teams\nFrontend Engineer, Cygnus Retail | Jun 2022 - Feb 2024\n- Set up the design system in Storybook, now used by 4 product teams\n- Cut the main bundle by 18% with route level code splitting and dependency pruning\n- Rebuilt the checkout flow in Next.js, moving Largest Contentful Paint from 2.4s to 1.2s"
+      ],
+      "reasoning": "Strongest overlap in experience. 4 years of experience against the 4+ asked for. Bachelors level education. No evidence of Kotlin, REST APIs, Android. Semantic fit 0.77, keyword fit 0.00.",
+      "missing_skills": [
+        "Kotlin",
+        "REST APIs",
+        "Android"
+      ],
+      "years_experience": 4.0,
+      "education_level": "bachelors",
+      "current_title": "Frontend Engineer",
+      "score_components": {
+        "semantic": 0.768,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 1.0
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.684
+        }
+      ],
+      "_resume_id": "daniel_chatterjee.txt"
+    },
+    {
+      "candidate_name": "Grace Shah",
+      "resume_path": "data/resumes/grace_shah.docx",
+      "match_score": 42.8,
+      "matched_skills": [],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Senior Product Manager, Trailhead Mobility | Jun 2023 - Present\n- Wrote the specs and metrics for the partner API that now carries 27% of volume\n- Grew activation by 40% by reordering the onboarding flow after 14 user interviews\n- Ran the pricing rework that moved gross margin up 4 points\nSenior Product Manager, Kalpataru Systems | Jun 2020 - Apr 2023\n- Ran the pricing rework that moved gross margin up 4 points\n- Grew activation by 18% by reordering the onboarding flow after 3 user interviews\n- Wrote the specs and metrics for the partner API that now carries 27% of volume\nProduct Manager, Nimbus Grid | Mar 2017 - Jul 2020\n- Ran the pricing rework that moved gross margin up 4 points\n- Grew activation by 18% by reordering the onboarding flow after 4 user interviews\n- Wrote the specs and metrics for the partner API that now carries 22% of volume"
+      ],
+      "reasoning": "Strongest overlap in experience. 9 years of experience against the 4+ asked for. Masters level education. No evidence of Kotlin, REST APIs, Android. Semantic fit 0.75, keyword fit 0.00.",
+      "missing_skills": [
+        "Kotlin",
+        "REST APIs",
+        "Android"
+      ],
+      "years_experience": 9.0,
+      "education_level": "masters",
+      "current_title": "Senior Product Manager",
+      "score_components": {
+        "semantic": 0.752,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.9
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.676
+        }
+      ],
+      "_resume_id": "grace_shah.docx"
+    }
+  ],
+  "filtered_out": [
+    {
+      "candidate_name": "Karthik Kulkarni",
+      "resume_path": "data/resumes/karthik_kulkarni.pdf",
+      "match_score": 47.8,
+      "matched_skills": [
+        "REST APIs"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Backend Engineer, Vertex Insure | Aug 2023 - Present\n- Raised unit test coverage on the ledger module from 427% to 87%\n- Handled 8k requests per second on the order service by adding Redis read through caching\n- Moved cross service messaging to Kafka with exactly once semantics for settlement events",
+        "[SKILLS] Java, Spring Boot, Microservices, PostgreSQL, Kafka, REST APIs, gRPC, Docker, Maven, Hibernate",
+        "[SUMMARY] Backend Engineer with 3 years on JVM services at scale. Enjoys the unglamorous parts, idempotency,\nretries and clean service boundaries."
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 1 of 3 critical skills (REST APIs). 3 years, short of the 4+ asked for. Bachelors level education. No evidence of Kotlin, Android. Semantic fit 0.66, keyword fit 0.12.",
+      "missing_skills": [
+        "Kotlin",
+        "Android"
+      ],
+      "years_experience": 3.0,
+      "education_level": "bachelors",
+      "current_title": "Backend Engineer",
+      "score_components": {
+        "semantic": 0.656,
+        "keyword": 0.12,
+        "skill_coverage": 0.333,
+        "experience_fit": 0.75
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.65
+        },
+        {
+          "section": "skills",
+          "cosine": 0.64
+        },
+        {
+          "section": "summary",
+          "cosine": 0.619
+        }
+      ],
+      "_resume_id": "karthik_kulkarni.pdf",
+      "filtered_out_because": [
+        "3 years experience, needs 4+"
+      ]
+    },
+    {
+      "candidate_name": "Rahul Desai",
+      "resume_path": "data/resumes/rahul_desai.docx",
+      "match_score": 46.6,
+      "matched_skills": [
+        "REST APIs"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Backend Engineer, Zeta Payments | Aug 2024 - Present\n- Wrote the async ingestion layer that handles 12k concurrent websocket clients\n- Owned the migration from Django 3 to Django 5 across 6 repositories\n- Introduced Celery based retry semantics that dropped webhook delivery failures by 31%",
+        "[SKILLS] Python, Django, FastAPI, PostgreSQL, REST APIs, Celery, Terraform, Kubernetes, pytest, RabbitMQ",
+        "[PROJECTS] - Internal feature flag service with a Postgres backed audit log and a small React console\n- Job scheduler with cron expressions, backpressure and dead letter handling"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 1 of 3 critical skills (REST APIs). 2 years, short of the 4+ asked for. Bachelors level education. No evidence of Kotlin, Android. Semantic fit 0.69, keyword fit 0.11.",
+      "missing_skills": [
+        "Kotlin",
+        "Android"
+      ],
+      "years_experience": 2.0,
+      "education_level": "bachelors",
+      "current_title": "Backend Engineer",
+      "score_components": {
+        "semantic": 0.691,
+        "keyword": 0.107,
+        "skill_coverage": 0.333,
+        "experience_fit": 0.5
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.674
+        },
+        {
+          "section": "skills",
+          "cosine": 0.622
+        },
+        {
+          "section": "projects",
+          "cosine": 0.606
+        },
+        {
+          "section": "summary",
+          "cosine": 0.64
+        }
+      ],
+      "_resume_id": "rahul_desai.docx",
+      "filtered_out_because": [
+        "2 years experience, needs 4+"
+      ]
+    },
+    {
+      "candidate_name": "Miguel Petrova",
+      "resume_path": "data/resumes/miguel_petrova.txt",
+      "match_score": 40.3,
+      "matched_skills": [],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Data Engineer, Orbital Media | Aug 2023 - Present\n- Built change data capture from 9 Postgres shards into Delta Lake using Debezium\n- Migrated batch ETL to structured streaming, dropping data freshness from 6 hours to 4 minutes\n- Cut Snowflake spend by 27% through clustering keys and warehouse right sizing"
+      ],
+      "reasoning": "Strongest overlap in experience. 3 years, short of the 4+ asked for. Bachelors level education. No evidence of Kotlin, REST APIs, Android. Semantic fit 0.73, keyword fit 0.00.",
+      "missing_skills": [
+        "Kotlin",
+        "REST APIs",
+        "Android"
+      ],
+      "years_experience": 3.0,
+      "education_level": "bachelors",
+      "current_title": "Data Engineer",
+      "score_components": {
+        "semantic": 0.728,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.75
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.664
+        }
+      ],
+      "_resume_id": "miguel_petrova.txt",
+      "filtered_out_because": [
+        "3 years experience, needs 4+"
+      ]
+    },
+    {
+      "candidate_name": "Arjun Alvarez",
+      "resume_path": "data/resumes/arjun_alvarez.txt",
+      "match_score": 35.3,
+      "matched_skills": [],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Data Scientist, Kalpataru Systems | Jan 2024 - Present\n- Found a 22% revenue leak in the checkout funnel through cohort and session level analysis\n- Designed and read out 9 experiments per quarter for the growth pod, including two pricing tests\n- Wrote the switchback design used for all marketplace supply experiments"
+      ],
+      "reasoning": "Strongest overlap in experience. 2 years, short of the 4+ asked for. Bachelors level education. No evidence of Kotlin, REST APIs, Android. Semantic fit 0.67, keyword fit 0.00.",
+      "missing_skills": [
+        "Kotlin",
+        "REST APIs",
+        "Android"
+      ],
+      "years_experience": 2.0,
+      "education_level": "bachelors",
+      "current_title": "Data Scientist",
+      "score_components": {
+        "semantic": 0.673,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.5
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.637
+        }
+      ],
+      "_resume_id": "arjun_alvarez.txt",
+      "filtered_out_because": [
+        "2 years experience, needs 4+"
+      ]
+    },
+    {
+      "candidate_name": "Manish Okonkwo",
+      "resume_path": "data/resumes/manish_okonkwo.pdf",
+      "match_score": 35.1,
+      "matched_skills": [],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Frontend Engineer, Vertex Insure | Mar 2023 - Present\n- Took the booking funnel to WCAG 2.1 AA and wired axe checks into CI\n- Set up the design system in Storybook, now used by 6 product teams\n- Rebuilt the checkout flow in Next.js, moving Largest Contentful Paint from 4.4s to 1.2s",
+        "[SKILLS] JavaScript, TypeScript, React, CSS, HTML, Redux, Storybook, Webpack, Cypress, React Native",
+        "[PROJECTS] - Realtime dashboard rendering 300k points per second on canvas without dropping frames\n- Offline first field survey app with IndexedDB sync and conflict resolution"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. 3 years, short of the 4+ asked for. Bachelors level education. No evidence of Kotlin, REST APIs, Android. Semantic fit 0.61, keyword fit 0.00.",
+      "missing_skills": [
+        "Kotlin",
+        "REST APIs",
+        "Android"
+      ],
+      "years_experience": 3.0,
+      "education_level": "bachelors",
+      "current_title": "Frontend Engineer",
+      "score_components": {
+        "semantic": 0.613,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.75
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.621
+        },
+        {
+          "section": "skills",
+          "cosine": 0.633
+        },
+        {
+          "section": "projects",
+          "cosine": 0.59
+        }
+      ],
+      "_resume_id": "manish_okonkwo.pdf",
+      "filtered_out_because": [
+        "3 years experience, needs 4+"
+      ]
+    },
+    {
+      "candidate_name": "Kabir Tanaka",
+      "resume_path": "data/resumes/kabir_tanaka.docx",
+      "match_score": 33.9,
+      "matched_skills": [],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Machine Learning Engineer, Sunbird Telecom | Jan 2024 - Present\n- Reduced inference p99 latency from 300ms to 20ms with ONNX quantisation\n- Cut model training time from 4 hours to under 90 minutes by moving the feature pipeline to Spark\n- Built an offline to online feature parity check that caught 6 silent training serving skews in one quarter",
+        "[PROJECTS] - Resume to role matcher using sentence embeddings and a FAISS index, served behind FastAPI\n- Demand forecasting service for 300k SKUs combining Prophet baselines with a LightGBM residual model"
+      ],
+      "reasoning": "Strongest overlap in experience and projects. 2 years, short of the 4+ asked for. Masters level education. No evidence of Kotlin, REST APIs, Android. Semantic fit 0.64, keyword fit 0.00.",
+      "missing_skills": [
+        "Kotlin",
+        "REST APIs",
+        "Android"
+      ],
+      "years_experience": 2.0,
+      "education_level": "masters",
+      "current_title": "Machine Learning Engineer",
+      "score_components": {
+        "semantic": 0.643,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.5
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.634
+        },
+        {
+          "section": "projects",
+          "cosine": 0.632
+        }
+      ],
+      "_resume_id": "kabir_tanaka.docx",
+      "filtered_out_because": [
+        "2 years experience, needs 4+"
+      ]
+    },
+    {
+      "candidate_name": "Omar Menon",
+      "resume_path": "data/resumes/omar_menon.pdf",
+      "match_score": 33.0,
+      "matched_skills": [],
+      "relevant_excerpts": [
+        "[PROJECTS] - Test data factory service that seeds isolated tenants for every CI run\n- Playwright based visual regression harness with per component screenshot baselines"
+      ],
+      "reasoning": "Strongest overlap in projects. 3 years, short of the 4+ asked for. Bachelors level education. No evidence of Kotlin, REST APIs, Android. Semantic fit 0.57, keyword fit 0.00.",
+      "missing_skills": [
+        "Kotlin",
+        "REST APIs",
+        "Android"
+      ],
+      "years_experience": 3.0,
+      "education_level": "bachelors",
+      "current_title": "QA Engineer",
+      "score_components": {
+        "semantic": 0.567,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.75
+      },
+      "matched_sections": [
+        {
+          "section": "projects",
+          "cosine": 0.649
+        }
+      ],
+      "_resume_id": "omar_menon.pdf",
+      "filtered_out_because": [
+        "3 years experience, needs 4+"
+      ]
+    },
+    {
+      "candidate_name": "Rohan Krishnan",
+      "resume_path": "data/resumes/rohan_krishnan.txt",
+      "match_score": 7.5,
+      "matched_skills": [],
+      "relevant_excerpts": [],
+      "reasoning": "3 years, short of the 4+ asked for. Bachelors level education. No evidence of Kotlin, REST APIs, Android. Semantic fit 0.00, keyword fit 0.00.",
+      "missing_skills": [
+        "Kotlin",
+        "REST APIs",
+        "Android"
+      ],
+      "years_experience": 3.0,
+      "education_level": "bachelors",
+      "current_title": "Machine Learning Engineer",
+      "score_components": {
+        "semantic": 0.0,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.75
+      },
+      "matched_sections": [],
+      "_resume_id": "rohan_krishnan.txt",
+      "filtered_out_because": [
+        "3 years experience, needs 4+"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+Backend Engineer, Payments Platform
+Finlark | Pune, India
+
+The team owns settlement, refunds and the ledger. Correctness matters more than raw
+throughput here, though we need both.
+
+Responsibilities
+- Build and operate microservices that move money, with strong idempotency guarantees
+- Work with Kafka for event driven flows between services
+- Model data carefully in PostgreSQL and keep migrations boring
+- Own your services in production, including on call
+
+Must have
+- 4+ years building backend services with Java and Spring Boot, or a Python equivalent
+- Solid grasp of REST API design and microservice boundaries
+- PostgreSQL or another relational database at scale
+- Experience with Docker and container orchestration
+
+Nice to have
+- Kafka, Redis, gRPC
+- Payments, ledgers, or any domain where reconciliation is part of the job

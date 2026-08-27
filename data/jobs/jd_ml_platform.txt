@@ -1,0 +1,24 @@
+Senior Machine Learning Engineer
+Zeta Payments | Bengaluru, India (hybrid)
+
+About the role
+We are building the risk and personalisation models that sit in the transaction path for
+millions of payments a day. You will own models end to end, which here means the feature
+pipeline, the training job, the serving path and the monitoring that wakes you up.
+
+What you will do
+- Design and ship production models for fraud scoring and merchant recommendations
+- Build reliable feature pipelines and keep offline and online features in parity
+- Take models to production yourself using Docker and our Kubernetes based serving stack
+- Set up drift and performance monitoring, and act on what it tells you
+
+Must have
+- 5+ years of Python in production, not just notebooks
+- Strong machine learning fundamentals with PyTorch or TensorFlow
+- Experience with SQL and large scale data processing such as Spark
+- Comfort with MLOps tooling, for example MLflow, Airflow or an equivalent
+
+Nice to have
+- Recommendation or ranking systems
+- AWS SageMaker, Ray, or low latency model serving
+- A masters or PhD in a quantitative field

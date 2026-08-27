@@ -1,0 +1,31 @@
+Ananya Mehta
+Senior Data Scientist | Berlin, Germany | ananya.mehta@example.com | +91 9690141944
+linkedin.com/in/ananya-mehta
+
+SUMMARY
+Senior Data Scientist with 7 years turning messy product data into decisions. Strongest in experimentation and causal questions where the answer changes a roadmap.
+
+SKILLS
+Python, SQL, Statistics, pandas, A/B Testing, Machine Learning, dbt, Time Series, PySpark, Bayesian Methods
+
+EXPERIENCE
+Senior Data Scientist, Trailhead Mobility | Mar 2022 - Present
+- Designed and read out 3 experiments per quarter for the growth pod, including two pricing tests
+- Found a 22% revenue leak in the checkout funnel through cohort and session level analysis
+- Built the north star metric tree that the leadership review has run on for 2 quarters
+
+Product Data Scientist, Finlark | Jun 2019 - Jul 2022
+- Wrote the switchback design used for all marketplace supply experiments
+- Replaced a rules based fraud filter with a logistic model, dropping false positives by 31%
+- Built the north star metric tree that the leadership review has run on for 2 quarters
+
+PROJECTS
+- Uplift modelling study on 300k users to decide who should receive a retention voucher
+- Bayesian hierarchical model for store level price elasticity across 14 regions
+
+EDUCATION
+Ph.D. in Computer Science, University of Waterloo, 2018
+B.Tech in Electronics, VIT Vellore, 2016
+
+CERTIFICATIONS
+- Deep Learning Specialization, Coursera

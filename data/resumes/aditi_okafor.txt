@@ -1,0 +1,27 @@
+Aditi Okafor
+Senior Frontend Engineer | Pune, India | aditi.okafor@example.com | +91 9413823396
+linkedin.com/in/aditi-okafor
+
+SUMMARY
+Senior Frontend Engineer with 6 years shipping user facing web products. Cares about performance budgets and accessibility as much as pixel accuracy.
+
+SKILLS
+JavaScript, TypeScript, React, CSS, HTML, Redux, Storybook, Cypress, Webpack, Jest
+
+EXPERIENCE
+Senior Frontend Engineer, Zeta Payments | Jun 2023 - Present
+- Cut the main bundle by 31% with route level code splitting and dependency pruning
+- Took the booking funnel to WCAG 2.1 AA and wired axe checks into CI
+- Added Cypress coverage for the top 4 user journeys, catching regressions before release
+
+Senior Frontend Engineer, Bluepeak Logistics | Aug 2020 - Nov 2023
+- Rebuilt the checkout flow in Next.js, moving Largest Contentful Paint from 2.4s to 1.2s
+- Added Cypress coverage for the top 9 user journeys, catching regressions before release
+- Cut the main bundle by 18% with route level code splitting and dependency pruning
+
+PROJECTS
+- Micro frontend shell using module federation for three independently deployed teams
+- Realtime dashboard rendering 45k points per second on canvas without dropping frames
+
+EDUCATION
+B.Tech in Computer Science, NIT Trichy, 2019

@@ -1,0 +1,881 @@
+{
+  "job_description": "Senior Frontend Engineer, Growth\nOrbital Media | Remote (India or EU)\n\nWe want someone to own the acquisition and onboarding surfaces of our web product.\nPerformance and accessibility are requirements here, not polish.\n\nWhat you will do\n- Build and maintain conversion critical flows in React and Next.js\n- Hold a performance budget and defend it in code review\n- Extend our design system and its Storybook documentation\n- Write Cypress and Jest coverage for the journeys that pay the bills\n\nMust have\n- 5+ years of frontend engineering with JavaScript and TypeScript\n- Deep React experience including state management patterns\n- Demonstrated work on web performance, Core Web Vitals or bundle size\n- Familiarity with accessibility standards such as WCAG 2.1\n\nNice to have\n- GraphQL, Tailwind CSS, micro frontends\n- Running A/B tests on the frontend",
+  "job_title": "Senior Frontend Engineer, Growth",
+  "retrieval": {
+    "mode": "hybrid",
+    "top_k": 10,
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "critical_skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Redux",
+      "Accessibility",
+      "Web Performance"
+    ],
+    "min_years": 5,
+    "candidates_considered": 33,
+    "candidates_filtered_out": 13,
+    "latency_ms": 207.8
+  },
+  "top_matches": [
+    {
+      "candidate_name": "Aditi Okafor",
+      "resume_path": "data/resumes/aditi_okafor.txt",
+      "match_score": 90.5,
+      "matched_skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Redux",
+        "Accessibility",
+        "Web Performance"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Senior Frontend Engineer, Zeta Payments | Jun 2023 - Present\n- Cut the main bundle by 31% with route level code splitting and dependency pruning\n- Took the booking funnel to WCAG 2.1 AA and wired axe checks into CI\n- Added Cypress coverage for the top 4 user journeys, catching regressions before release\nSenior Frontend Engineer, Bluepeak Logistics | Aug 2020 - Nov 2023\n- Rebuilt the checkout flow in Next.js, moving Largest Contentful Paint from 2.4s to 1.2s\n- Added Cypress coverage for the top 9 user journeys, catching regressions before release\n- Cut the main bundle by 18% with route level code splitting and dependency pruning",
+        "[SKILLS] JavaScript, TypeScript, React, CSS, HTML, Redux, Storybook, Cypress, Webpack, Jest",
+        "[SUMMARY] Senior Frontend Engineer with 6 years shipping user facing web products. Cares about performance budgets and accessibility as much as pixel accuracy."
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 6 of 6 critical skills (JavaScript, TypeScript, React, Redux, Accessibility). 6 years of experience against the 5+ asked for. Bachelors level education. Semantic fit 0.81, keyword fit 0.95.",
+      "missing_skills": [],
+      "years_experience": 6.0,
+      "education_level": "bachelors",
+      "current_title": "Senior Frontend Engineer",
+      "score_components": {
+        "semantic": 0.814,
+        "keyword": 0.954,
+        "skill_coverage": 1.0,
+        "experience_fit": 0.98
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.722
+        },
+        {
+          "section": "skills",
+          "cosine": 0.73
+        },
+        {
+          "section": "summary",
+          "cosine": 0.749
+        },
+        {
+          "section": "projects",
+          "cosine": 0.694
+        }
+      ],
+      "_resume_id": "aditi_okafor.txt"
+    },
+    {
+      "candidate_name": "Pooja Iyer",
+      "resume_path": "data/resumes/pooja_iyer.docx",
+      "match_score": 88.0,
+      "matched_skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Redux",
+        "Accessibility",
+        "Web Performance"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Senior Frontend Engineer, Bluepeak Logistics | Mar 2023 - Present\n- Took the booking funnel to WCAG 2.1 AA and wired axe checks into CI\n- Added Cypress coverage for the top 9 user journeys, catching regressions before release\n- Set up the design system in Storybook, now used by 9 product teams\nSenior Frontend Engineer, Nimbus Grid | Jan 2020 - Feb 2023\n- Cut the main bundle by 31% with route level code splitting and dependency pruning\n- Rebuilt the checkout flow in Next.js, moving Largest Contentful Paint from 6.4s to 1.2s\n- Set up the design system in Storybook, now used by 3 product teams",
+        "[SKILLS] JavaScript, TypeScript, React, CSS, HTML, Redux, Tailwind CSS, Cypress, Webpack",
+        "[EXPERIENCE] - Set up the design system in Storybook, now used by 3 product teams\nSenior Frontend Engineer, Vertex Insure | Jan 2017 - Feb 2020\n- Took the booking funnel to WCAG 2.1 AA and wired axe checks into CI\n- Rebuilt the checkout flow in Next.js, moving Largest Contentful Paint from 2.4s to 1.2s\n- Added Cypress coverage for the top 9 user journeys, catching regressions before release"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 6 of 6 critical skills (JavaScript, TypeScript, React, Redux, Accessibility). 9 years of experience against the 5+ asked for. Masters level education. Semantic fit 0.80, keyword fit 0.89.",
+      "missing_skills": [],
+      "years_experience": 9.0,
+      "education_level": "masters",
+      "current_title": "Senior Frontend Engineer",
+      "score_components": {
+        "semantic": 0.802,
+        "keyword": 0.888,
+        "skill_coverage": 1.0,
+        "experience_fit": 0.92
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.705
+        },
+        {
+          "section": "skills",
+          "cosine": 0.735
+        },
+        {
+          "section": "experience",
+          "cosine": 0.682
+        },
+        {
+          "section": "summary",
+          "cosine": 0.748
+        }
+      ],
+      "_resume_id": "pooja_iyer.docx"
+    },
+    {
+      "candidate_name": "Tanvi Fischer",
+      "resume_path": "data/resumes/tanvi_fischer.docx",
+      "match_score": 46.8,
+      "matched_skills": [
+        "React"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Platform Engineer, Zeta Payments | Jun 2022 - Present\n- Introduced Celery based retry semantics that dropped webhook delivery failures by 40%\n- Led the FastAPI rewrite of the notification service, now sending 3M messages a month\n- Owned the migration from Django 3 to Django 5 across 9 repositories\nBackend Engineer, Bluepeak Logistics | Jun 2019 - Jul 2022\n- Owned the migration from Django 3 to Django 5 across 9 repositories\n- Killed 9 N+1 query hotspots found through pg_stat_statements, halving median response time\n- Led the FastAPI rewrite of the notification service, now sending 5M messages a month",
+        "[PROJECTS] - Internal feature flag service with a Postgres backed audit log and a small React console\n- Job scheduler with cron expressions, backpressure and dead letter handling",
+        "[SKILLS] Python, Django, FastAPI, PostgreSQL, REST APIs, Celery, SQLAlchemy, AWS, Redis, GraphQL"
+      ],
+      "reasoning": "Strongest overlap in experience and projects. Covers 1 of 6 critical skills (React). 7 years of experience against the 5+ asked for. Bachelors level education. No evidence of JavaScript, TypeScript, Redux. Semantic fit 0.69, keyword fit 0.10.",
+      "missing_skills": [
+        "JavaScript",
+        "TypeScript",
+        "Redux",
+        "Accessibility",
+        "Web Performance"
+      ],
+      "years_experience": 7.0,
+      "education_level": "bachelors",
+      "current_title": "Platform Engineer",
+      "score_components": {
+        "semantic": 0.688,
+        "keyword": 0.103,
+        "skill_coverage": 0.167,
+        "experience_fit": 0.96
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.651
+        },
+        {
+          "section": "projects",
+          "cosine": 0.708
+        },
+        {
+          "section": "skills",
+          "cosine": 0.647
+        },
+        {
+          "section": "summary",
+          "cosine": 0.643
+        }
+      ],
+      "_resume_id": "tanvi_fischer.docx"
+    },
+    {
+      "candidate_name": "Laura Bhat",
+      "resume_path": "data/resumes/laura_bhat.pdf",
+      "match_score": 43.6,
+      "matched_skills": [],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Senior Data Engineer, Orbital Media | Aug 2023 - Present\n- Own 6 Airflow DAGs feeding the warehouse, holding SLA hit rate above 99.5%\n- Migrated batch ETL to structured streaming, dropping data freshness from 6 hours to 4 minutes\n- Cut Snowflake spend by 27% through clustering keys and warehouse right sizing\nData Engineer, Zeta Payments | Aug 2021 - Feb 2023\n- Migrated batch ETL to structured streaming, dropping data freshness from 6 hours to 4 minutes\n- Built change data capture from 14 Postgres shards into Delta Lake using Debezium\n- Cut Snowflake spend by 12% through clustering keys and warehouse right sizing"
+      ],
+      "reasoning": "Strongest overlap in experience. 8 years of experience against the 5+ asked for. Masters level education. No evidence of JavaScript, TypeScript, React. Semantic fit 0.76, keyword fit 0.00.",
+      "missing_skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Redux",
+        "Accessibility",
+        "Web Performance"
+      ],
+      "years_experience": 8.0,
+      "education_level": "masters",
+      "current_title": "Senior Data Engineer",
+      "score_components": {
+        "semantic": 0.76,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.94
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.68
+        }
+      ],
+      "_resume_id": "laura_bhat.pdf"
+    },
+    {
+      "candidate_name": "Ananya Mehta",
+      "resume_path": "data/resumes/ananya_mehta.txt",
+      "match_score": 41.4,
+      "matched_skills": [],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Senior Data Scientist, Trailhead Mobility | Mar 2022 - Present\n- Designed and read out 3 experiments per quarter for the growth pod, including two pricing tests\n- Found a 22% revenue leak in the checkout funnel through cohort and session level analysis\n- Built the north star metric tree that the leadership review has run on for 2 quarters\nProduct Data Scientist, Finlark | Jun 2019 - Jul 2022\n- Wrote the switchback design used for all marketplace supply experiments\n- Replaced a rules based fraud filter with a logistic model, dropping false positives by 31%\n- Built the north star metric tree that the leadership review has run on for 2 quarters"
+      ],
+      "reasoning": "Strongest overlap in experience. 7 years of experience against the 5+ asked for. Phd level education. No evidence of JavaScript, TypeScript, React. Semantic fit 0.71, keyword fit 0.00.",
+      "missing_skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Redux",
+        "Accessibility",
+        "Web Performance"
+      ],
+      "years_experience": 7.0,
+      "education_level": "phd",
+      "current_title": "Senior Data Scientist",
+      "score_components": {
+        "semantic": 0.708,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.96
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.654
+        }
+      ],
+      "_resume_id": "ananya_mehta.txt"
+    },
+    {
+      "candidate_name": "Grace Shah",
+      "resume_path": "data/resumes/grace_shah.docx",
+      "match_score": 40.9,
+      "matched_skills": [],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Senior Product Manager, Trailhead Mobility | Jun 2023 - Present\n- Wrote the specs and metrics for the partner API that now carries 27% of volume\n- Grew activation by 40% by reordering the onboarding flow after 14 user interviews\n- Ran the pricing rework that moved gross margin up 4 points\nSenior Product Manager, Kalpataru Systems | Jun 2020 - Apr 2023\n- Ran the pricing rework that moved gross margin up 4 points\n- Grew activation by 18% by reordering the onboarding flow after 3 user interviews\n- Wrote the specs and metrics for the partner API that now carries 27% of volume\nProduct Manager, Nimbus Grid | Mar 2017 - Jul 2020\n- Ran the pricing rework that moved gross margin up 4 points\n- Grew activation by 18% by reordering the onboarding flow after 4 user interviews\n- Wrote the specs and metrics for the partner API that now carries 22% of volume",
+        "[SUMMARY] Senior Product Manager with 9 years shipping fintech and marketplace products. Works close to engineering and writes the metrics before the spec."
+      ],
+      "reasoning": "Strongest overlap in experience and summary. 9 years of experience against the 5+ asked for. Masters level education. No evidence of JavaScript, TypeScript, React. Semantic fit 0.70, keyword fit 0.00.",
+      "missing_skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Redux",
+        "Accessibility",
+        "Web Performance"
+      ],
+      "years_experience": 9.0,
+      "education_level": "masters",
+      "current_title": "Senior Product Manager",
+      "score_components": {
+        "semantic": 0.705,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.92
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.682
+        },
+        {
+          "section": "summary",
+          "cosine": 0.627
+        }
+      ],
+      "_resume_id": "grace_shah.docx"
+    },
+    {
+      "candidate_name": "Divya Farouk",
+      "resume_path": "data/resumes/divya_farouk.pdf",
+      "match_score": 40.7,
+      "matched_skills": [],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Senior Backend Engineer, Helios Health | Mar 2023 - Present\n- Moved cross service messaging to Kafka with exactly once semantics for settlement events\n- Broke a 3 year old payments monolith into 4 Spring Boot services with a zero downtime cutover\n- Brought p99 latency on the catalogue API from 200ms down to 35ms\nSenior Backend Engineer, Finlark | Jun 2020 - Apr 2023\n- Moved cross service messaging to Kafka with exactly once semantics for settlement events\n- Raised unit test coverage on the ledger module from 422% to 87%\n- Handled 8k requests per second on the order service by adding Redis read through caching",
+        "[EXPERIENCE] - Handled 8k requests per second on the order service by adding Redis read through caching\nSoftware Engineer II, Cygnus Retail | Jun 2017 - Jul 2020\n- Brought p99 latency on the catalogue API from 600ms down to 35ms\n- Broke a 5 year old payments monolith into 4 Spring Boot services with a zero downtime cutover\n- Handled 5k requests per second on the order service by adding Redis read through caching",
+        "[SKILLS] Java, Spring Boot, Microservices, PostgreSQL, Kafka, REST APIs, Redis, Cassandra, Hibernate"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. 9 years of experience against the 5+ asked for. Bachelors level education. No evidence of JavaScript, TypeScript, React. Semantic fit 0.70, keyword fit 0.00.",
+      "missing_skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Redux",
+        "Accessibility",
+        "Web Performance"
+      ],
+      "years_experience": 9.0,
+      "education_level": "bachelors",
+      "current_title": "Senior Backend Engineer",
+      "score_components": {
+        "semantic": 0.699,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.92
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.662
+        },
+        {
+          "section": "experience",
+          "cosine": 0.629
+        },
+        {
+          "section": "skills",
+          "cosine": 0.633
+        },
+        {
+          "section": "summary",
+          "cosine": 0.679
+        }
+      ],
+      "_resume_id": "divya_farouk.pdf"
+    },
+    {
+      "candidate_name": "Neha Bose",
+      "resume_path": "data/resumes/neha_bose.pdf",
+      "match_score": 40.4,
+      "matched_skills": [],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Platform Engineer, Trailhead Mobility | Jun 2023 - Present\n- Owned the migration from Django 3 to Django 5 across 14 repositories\n- Led the FastAPI rewrite of the notification service, now sending 3M messages a month\n- Introduced Celery based retry semantics that dropped webhook delivery failures by 22%\nPlatform Engineer, Cygnus Retail | Mar 2019 - Nov 2023\n- Led the FastAPI rewrite of the notification service, now sending 12M messages a month\n- Owned the migration from Django 3 to Django 5 across 9 repositories\n- Wrote the async ingestion layer that handles 8k concurrent websocket clients\nSenior Software Engineer, Nimbus Grid | Aug 2016 - Feb 2019\n- Owned the migration from Django 3 to Django 5 across 14 repositories\n- Wrote the async ingestion layer that handles 12k concurrent websocket clients\n- Led the FastAPI rewrite of the notification service, now sending 5M messages a month",
+        "[SKILLS] Python, Django, FastAPI, PostgreSQL, REST APIs, Celery, SQLAlchemy, RabbitMQ, Terraform",
+        "[SUMMARY] Platform Engineer with 10 years building Python services and the tooling around them. Bias towards\nsmall, well tested services over frameworks."
+      ],
+      "reasoning": "Strongest overlap in experience and skills. 10 years of experience against the 5+ asked for. Bachelors level education. No evidence of JavaScript, TypeScript, React. Semantic fit 0.70, keyword fit 0.00.",
+      "missing_skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Redux",
+        "Accessibility",
+        "Web Performance"
+      ],
+      "years_experience": 10.0,
+      "education_level": "bachelors",
+      "current_title": "Platform Engineer",
+      "score_components": {
+        "semantic": 0.697,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.9
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.674
+        },
+        {
+          "section": "skills",
+          "cosine": 0.648
+        },
+        {
+          "section": "summary",
+          "cosine": 0.639
+        }
+      ],
+      "_resume_id": "neha_bose.pdf"
+    },
+    {
+      "candidate_name": "Marcus Haddad",
+      "resume_path": "data/resumes/marcus_haddad.pdf",
+      "match_score": 39.9,
+      "matched_skills": [],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Mobile Engineer, Nimbus Grid | Aug 2022 - Present\n- Cut app size by 12% using dynamic feature modules\n- Shipped the Compose rewrite of the home tab to 8M monthly active users\n- Dropped crash affected sessions by 31% through a stricter lifecycle audit\nMobile Engineer, Trailhead Mobility | Mar 2019 - Nov 2022\n- Cut app size by 31% using dynamic feature modules\n- Shipped the Compose rewrite of the home tab to 3M monthly active users\n- Dropped crash affected sessions by 40% through a stricter lifecycle audit",
+        "[SKILLS] Kotlin, Android, Jetpack Compose, Coroutines, REST APIs, Room, Swift, Kotlin Multiplatform, Firebase"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. 7 years of experience against the 5+ asked for. Bachelors level education. No evidence of JavaScript, TypeScript, React. Semantic fit 0.67, keyword fit 0.00.",
+      "missing_skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Redux",
+        "Accessibility",
+        "Web Performance"
+      ],
+      "years_experience": 7.0,
+      "education_level": "bachelors",
+      "current_title": "Mobile Engineer",
+      "score_components": {
+        "semantic": 0.674,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.96
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.648
+        },
+        {
+          "section": "skills",
+          "cosine": 0.623
+        }
+      ],
+      "_resume_id": "marcus_haddad.pdf"
+    },
+    {
+      "candidate_name": "Jonas Joshi",
+      "resume_path": "data/resumes/jonas_joshi.docx",
+      "match_score": 39.7,
+      "matched_skills": [],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Site Reliability Engineer, Finlark | Mar 2023 - Present\n- Cut the cloud bill by 40% using spot node pools and right sized resource requests\n- Wrote the Terraform modules every product team now uses to stand up an environment\n- Brought deploy frequency from weekly to 6 times a day with trunk based CI\nPlatform SRE, Nimbus Grid | Mar 2020 - Jul 2023\n- Run 3 EKS clusters across three regions with GitOps delivery through ArgoCD\n- Brought deploy frequency from weekly to 4 times a day with trunk based CI\n- Wrote the Terraform modules every product team now uses to stand up an environment"
+      ],
+      "reasoning": "Strongest overlap in experience. 6 years of experience against the 5+ asked for. Bachelors level education. No evidence of JavaScript, TypeScript, React. Semantic fit 0.66, keyword fit 0.00.",
+      "missing_skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Redux",
+        "Accessibility",
+        "Web Performance"
+      ],
+      "years_experience": 6.0,
+      "education_level": "bachelors",
+      "current_title": "Site Reliability Engineer",
+      "score_components": {
+        "semantic": 0.664,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.98
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.632
+        }
+      ],
+      "_resume_id": "jonas_joshi.docx"
+    }
+  ],
+  "filtered_out": [
+    {
+      "candidate_name": "Daniel Chatterjee",
+      "resume_path": "data/resumes/daniel_chatterjee.txt",
+      "match_score": 91.0,
+      "matched_skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Redux",
+        "Accessibility",
+        "Web Performance"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Frontend Engineer, Orbital Media | Jun 2024 - Present\n- Took the booking funnel to WCAG 2.1 AA and wired axe checks into CI\n- Cut the main bundle by 31% with route level code splitting and dependency pruning\n- Set up the design system in Storybook, now used by 9 product teams\nFrontend Engineer, Cygnus Retail | Jun 2022 - Feb 2024\n- Set up the design system in Storybook, now used by 4 product teams\n- Cut the main bundle by 18% with route level code splitting and dependency pruning\n- Rebuilt the checkout flow in Next.js, moving Largest Contentful Paint from 2.4s to 1.2s",
+        "[SKILLS] JavaScript, TypeScript, React, CSS, HTML, Redux, Next.js, Accessibility, Storybook",
+        "[SUMMARY] Frontend Engineer with 4 years shipping user facing web products. Cares about performance budgets and accessibility as much as pixel accuracy."
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 6 of 6 critical skills (JavaScript, TypeScript, React, Redux, Accessibility). 4 years, short of the 5+ asked for. Bachelors level education. Semantic fit 0.88, keyword fit 0.91.",
+      "missing_skills": [],
+      "years_experience": 4.0,
+      "education_level": "bachelors",
+      "current_title": "Frontend Engineer",
+      "score_components": {
+        "semantic": 0.883,
+        "keyword": 0.913,
+        "skill_coverage": 1.0,
+        "experience_fit": 0.8
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.771
+        },
+        {
+          "section": "skills",
+          "cosine": 0.729
+        },
+        {
+          "section": "summary",
+          "cosine": 0.74
+        },
+        {
+          "section": "projects",
+          "cosine": 0.685
+        }
+      ],
+      "_resume_id": "daniel_chatterjee.txt",
+      "filtered_out_because": [
+        "4 years experience, needs 5+"
+      ]
+    },
+    {
+      "candidate_name": "Manish Okonkwo",
+      "resume_path": "data/resumes/manish_okonkwo.pdf",
+      "match_score": 86.1,
+      "matched_skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Redux",
+        "Accessibility",
+        "Web Performance"
+      ],
+      "relevant_excerpts": [
+        "[SKILLS] JavaScript, TypeScript, React, CSS, HTML, Redux, Storybook, Webpack, Cypress, React Native",
+        "[EXPERIENCE] Frontend Engineer, Vertex Insure | Mar 2023 - Present\n- Took the booking funnel to WCAG 2.1 AA and wired axe checks into CI\n- Set up the design system in Storybook, now used by 6 product teams\n- Rebuilt the checkout flow in Next.js, moving Largest Contentful Paint from 4.4s to 1.2s",
+        "[SUMMARY] Frontend Engineer with 3 years shipping user facing web products. Cares about performance budgets\nand accessibility as much as pixel accuracy."
+      ],
+      "reasoning": "Strongest overlap in skills and experience. Covers 6 of 6 critical skills (JavaScript, TypeScript, React, Redux, Accessibility). 3 years, short of the 5+ asked for. Bachelors level education. Semantic fit 0.78, keyword fit 1.00.",
+      "missing_skills": [],
+      "years_experience": 3.0,
+      "education_level": "bachelors",
+      "current_title": "Frontend Engineer",
+      "score_components": {
+        "semantic": 0.779,
+        "keyword": 1.0,
+        "skill_coverage": 1.0,
+        "experience_fit": 0.6
+      },
+      "matched_sections": [
+        {
+          "section": "skills",
+          "cosine": 0.735
+        },
+        {
+          "section": "experience",
+          "cosine": 0.695
+        },
+        {
+          "section": "summary",
+          "cosine": 0.749
+        }
+      ],
+      "_resume_id": "manish_okonkwo.pdf",
+      "filtered_out_because": [
+        "3 years experience, needs 5+"
+      ]
+    },
+    {
+      "candidate_name": "Siddharth Lin",
+      "resume_path": "data/resumes/siddharth_lin.txt",
+      "match_score": 47.1,
+      "matched_skills": [
+        "React"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Backend Engineer, Trailhead Mobility | Mar 2024 - Present\n- Owned the migration from Django 3 to Django 5 across 3 repositories\n- Wrote the async ingestion layer that handles 3k concurrent websocket clients\n- Killed 9 N+1 query hotspots found through pg_stat_statements, halving median response time\nSenior Software Engineer, Zeta Payments | Aug 2022 - Feb 2024\n- Introduced Celery based retry semantics that dropped webhook delivery failures by 27%\n- Killed 3 N+1 query hotspots found through pg_stat_statements, halving median response time\n- Owned the migration from Django 3 to Django 5 across 14 repositories",
+        "[SKILLS] Python, Django, FastAPI, PostgreSQL, REST APIs, Celery, Redis, GraphQL, SQLAlchemy, gRPC, Kubernetes",
+        "[PROJECTS] - Internal feature flag service with a Postgres backed audit log and a small React console\n- Document extraction API over invoices using pdfplumber with a rules first, model second fallback"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. Covers 1 of 6 critical skills (React). 4 years, short of the 5+ asked for. Masters level education. No evidence of JavaScript, TypeScript, Redux. Semantic fit 0.73, keyword fit 0.10.",
+      "missing_skills": [
+        "JavaScript",
+        "TypeScript",
+        "Redux",
+        "Accessibility",
+        "Web Performance"
+      ],
+      "years_experience": 4.0,
+      "education_level": "masters",
+      "current_title": "Backend Engineer",
+      "score_components": {
+        "semantic": 0.731,
+        "keyword": 0.103,
+        "skill_coverage": 0.167,
+        "experience_fit": 0.8
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.687
+        },
+        {
+          "section": "skills",
+          "cosine": 0.646
+        },
+        {
+          "section": "projects",
+          "cosine": 0.664
+        },
+        {
+          "section": "summary",
+          "cosine": 0.677
+        }
+      ],
+      "_resume_id": "siddharth_lin.txt",
+      "filtered_out_because": [
+        "4 years experience, needs 5+"
+      ]
+    },
+    {
+      "candidate_name": "Rahul Desai",
+      "resume_path": "data/resumes/rahul_desai.docx",
+      "match_score": 41.6,
+      "matched_skills": [
+        "React"
+      ],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Backend Engineer, Zeta Payments | Aug 2024 - Present\n- Wrote the async ingestion layer that handles 12k concurrent websocket clients\n- Owned the migration from Django 3 to Django 5 across 6 repositories\n- Introduced Celery based retry semantics that dropped webhook delivery failures by 31%",
+        "[PROJECTS] - Internal feature flag service with a Postgres backed audit log and a small React console\n- Job scheduler with cron expressions, backpressure and dead letter handling",
+        "[SKILLS] Python, Django, FastAPI, PostgreSQL, REST APIs, Celery, Terraform, Kubernetes, pytest, RabbitMQ"
+      ],
+      "reasoning": "Strongest overlap in experience and projects. Covers 1 of 6 critical skills (React). 2 years, short of the 5+ asked for. Bachelors level education. No evidence of JavaScript, TypeScript, Redux. Semantic fit 0.69, keyword fit 0.11.",
+      "missing_skills": [
+        "JavaScript",
+        "TypeScript",
+        "Redux",
+        "Accessibility",
+        "Web Performance"
+      ],
+      "years_experience": 2.0,
+      "education_level": "bachelors",
+      "current_title": "Backend Engineer",
+      "score_components": {
+        "semantic": 0.693,
+        "keyword": 0.112,
+        "skill_coverage": 0.167,
+        "experience_fit": 0.4
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.655
+        },
+        {
+          "section": "projects",
+          "cosine": 0.708
+        },
+        {
+          "section": "skills",
+          "cosine": 0.641
+        },
+        {
+          "section": "summary",
+          "cosine": 0.679
+        }
+      ],
+      "_resume_id": "rahul_desai.docx",
+      "filtered_out_because": [
+        "2 years experience, needs 5+"
+      ]
+    },
+    {
+      "candidate_name": "Yuki Adeyemi",
+      "resume_path": "data/resumes/yuki_adeyemi.docx",
+      "match_score": 38.8,
+      "matched_skills": [],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Android Engineer, Helios Health | Aug 2024 - Present\n- Shipped the Compose rewrite of the home tab to 2M monthly active users\n- Cut app size by 22% using dynamic feature modules\n- Set up the release train with staged rollouts and automated regression suites\nAndroid Engineer, Finlark | Jun 2022 - Feb 2024\n- Brought cold start from 2.2s to 1.4s by deferring non critical initialisation\n- Dropped crash affected sessions by 12% through a stricter lifecycle audit\n- Shipped the Compose rewrite of the home tab to 8M monthly active users",
+        "[SKILLS] Kotlin, Android, Jetpack Compose, Coroutines, REST APIs, Room, CI/CD, Firebase, Kotlin Multiplatform, Swift"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. 4 years, short of the 5+ asked for. Bachelors level education. No evidence of JavaScript, TypeScript, React. Semantic fit 0.68, keyword fit 0.00.",
+      "missing_skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Redux",
+        "Accessibility",
+        "Web Performance"
+      ],
+      "years_experience": 4.0,
+      "education_level": "bachelors",
+      "current_title": "Android Engineer",
+      "score_components": {
+        "semantic": 0.684,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.8
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.655
+        },
+        {
+          "section": "skills",
+          "cosine": 0.62
+        }
+      ],
+      "_resume_id": "yuki_adeyemi.docx",
+      "filtered_out_because": [
+        "4 years experience, needs 5+"
+      ]
+    },
+    {
+      "candidate_name": "Vikram Verma",
+      "resume_path": "data/resumes/vikram_verma.pdf",
+      "match_score": 38.4,
+      "matched_skills": [],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Data Scientist, Helios Health | Jan 2024 - Present\n- Wrote the switchback design used for all marketplace supply experiments\n- Found a 12% revenue leak in the checkout funnel through cohort and session level analysis\n- Replaced a rules based fraud filter with a logistic model, dropping false positives by 12%\nSenior Data Scientist, Northwind Analytics | Jun 2022 - Nov 2024\n- Wrote the switchback design used for all marketplace supply experiments\n- Replaced a rules based fraud filter with a logistic model, dropping false positives by 31%\n- Found a 12% revenue leak in the checkout funnel through cohort and session level analysis"
+      ],
+      "reasoning": "Strongest overlap in experience. 4 years, short of the 5+ asked for. Masters level education. No evidence of JavaScript, TypeScript, React. Semantic fit 0.68, keyword fit 0.00.",
+      "missing_skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Redux",
+        "Accessibility",
+        "Web Performance"
+      ],
+      "years_experience": 4.0,
+      "education_level": "masters",
+      "current_title": "Data Scientist",
+      "score_components": {
+        "semantic": 0.676,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.8
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.638
+        }
+      ],
+      "_resume_id": "vikram_verma.pdf",
+      "filtered_out_because": [
+        "4 years experience, needs 5+"
+      ]
+    },
+    {
+      "candidate_name": "Aisha Pillai",
+      "resume_path": "data/resumes/aisha_pillai.txt",
+      "match_score": 37.7,
+      "matched_skills": [],
+      "relevant_excerpts": [
+        "[EXPERIENCE] DevOps Engineer, Trailhead Mobility | Aug 2024 - Present\n- Reduced mean time to recovery from 2 hours to 90 minutes with runbooks and better alerts\n- Cut the cloud bill by 40% using spot node pools and right sized resource requests\n- Wrote the Terraform modules every product team now uses to stand up an environment\nSite Reliability Engineer, Sunbird Telecom | Mar 2022 - Nov 2024\n- Cut the cloud bill by 18% using spot node pools and right sized resource requests\n- Wrote the Terraform modules every product team now uses to stand up an environment\n- Brought deploy frequency from weekly to 3 times a day with trunk based CI",
+        "[SKILLS] Kubernetes, Terraform, AWS, Docker, CI/CD, Linux, Istio, ArgoCD, GitHub Actions"
+      ],
+      "reasoning": "Strongest overlap in experience and skills. 4 years, short of the 5+ asked for. Masters level education. No evidence of JavaScript, TypeScript, React. Semantic fit 0.66, keyword fit 0.00.",
+      "missing_skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Redux",
+        "Accessibility",
+        "Web Performance"
+      ],
+      "years_experience": 4.0,
+      "education_level": "masters",
+      "current_title": "DevOps Engineer",
+      "score_components": {
+        "semantic": 0.66,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.8
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.638
+        },
+        {
+          "section": "skills",
+          "cosine": 0.629
+        }
+      ],
+      "_resume_id": "aisha_pillai.txt",
+      "filtered_out_because": [
+        "4 years experience, needs 5+"
+      ]
+    },
+    {
+      "candidate_name": "Miguel Petrova",
+      "resume_path": "data/resumes/miguel_petrova.txt",
+      "match_score": 37.2,
+      "matched_skills": [],
+      "relevant_excerpts": [
+        "[EXPERIENCE] Data Engineer, Orbital Media | Aug 2023 - Present\n- Built change data capture from 9 Postgres shards into Delta Lake using Debezium\n- Migrated batch ETL to structured streaming, dropping data freshness from 6 hours to 4 minutes\n- Cut Snowflake spend by 27% through clustering keys and warehouse right sizing"
+      ],
+      "reasoning": "Strongest overlap in experience. 3 years, short of the 5+ asked for. Bachelors level education. No evidence of JavaScript, TypeScript, React. Semantic fit 0.69, keyword fit 0.00.",
+      "missing_skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Redux",
+        "Accessibility",
+        "Web Performance"
+      ],
+      "years_experience": 3.0,
+      "education_level": "bachelors",
+      "current_title": "Data Engineer",
+      "score_components": {
+        "semantic": 0.694,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.6
+      },
+      "matched_sections": [
+        {
+          "section": "experience",
+          "cosine": 0.647
+        }
+      ],
+      "_resume_id": "miguel_petrova.txt",
+      "filtered_out_because": [
+        "3 years experience, needs 5+"
+      ]
+    },
+    {
+      "candidate_name": "Karthik Kulkarni",
+      "resume_path": "data/resumes/karthik_kulkarni.pdf",
+      "match_score": 32.5,
+      "matched_skills": [],
+      "relevant_excerpts": [
+        "[SKILLS] Java, Spring Boot, Microservices, PostgreSQL, Kafka, REST APIs, gRPC, Docker, Maven, Hibernate",
+        "[SUMMARY] Backend Engineer with 3 years on JVM services at scale. Enjoys the unglamorous parts, idempotency,\nretries and clean service boundaries."
+      ],
+      "reasoning": "Strongest overlap in skills and summary. 3 years, short of the 5+ asked for. Bachelors level education. No evidence of JavaScript, TypeScript, React. Semantic fit 0.59, keyword fit 0.00.",
+      "missing_skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Redux",
+        "Accessibility",
+        "Web Performance"
+      ],
+      "years_experience": 3.0,
+      "education_level": "bachelors",
+      "current_title": "Backend Engineer",
+      "score_components": {
+        "semantic": 0.588,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.6
+      },
+      "matched_sections": [
+        {
+          "section": "skills",
+          "cosine": 0.63
+        },
+        {
+          "section": "summary",
+          "cosine": 0.679
+        }
+      ],
+      "_resume_id": "karthik_kulkarni.pdf",
+      "filtered_out_because": [
+        "3 years experience, needs 5+"
+      ]
+    },
+    {
+      "candidate_name": "Omar Menon",
+      "resume_path": "data/resumes/omar_menon.pdf",
+      "match_score": 29.6,
+      "matched_skills": [],
+      "relevant_excerpts": [
+        "[PROJECTS] - Test data factory service that seeds isolated tenants for every CI run\n- Playwright based visual regression harness with per component screenshot baselines"
+      ],
+      "reasoning": "Strongest overlap in projects. 3 years, short of the 5+ asked for. Bachelors level education. No evidence of JavaScript, TypeScript, React. Semantic fit 0.52, keyword fit 0.00.",
+      "missing_skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Redux",
+        "Accessibility",
+        "Web Performance"
+      ],
+      "years_experience": 3.0,
+      "education_level": "bachelors",
+      "current_title": "QA Engineer",
+      "score_components": {
+        "semantic": 0.524,
+        "keyword": 0.0,
+        "skill_coverage": 0.0,
+        "experience_fit": 0.6
+      },
+      "matched_sections": [
+        {
+          "section": "projects",
+          "cosine": 0.624
+        }
+      ],
+      "_resume_id": "omar_menon.pdf",
+      "filtered_out_because": [
+        "3 years experience, needs 5+"
+      ]
+    }
+  ]
+}
